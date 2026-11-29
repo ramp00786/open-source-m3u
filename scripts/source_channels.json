@@ -5177,6 +5177,14 @@
   },
   {
     "lang": "English",
+    "category": "Sports",
+    "extinf": "#EXTINF:-1 tvg-id=\"ACLCornholeTV.us@SD\" tvg-logo=\"https://i.imgur.com/lBIq2ZD.png\" group-title=\"Sports\",ACL Cornhole TV (1080p)",
+    "url": "https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8",
+    "name": "ACL Cornhole TV (1080p)",
+    "tvg_id": "ACLCornholeTV.us@SD"
+  },
+  {
+    "lang": "English",
     "category": "News",
     "extinf": "#EXTINF:-1 tvg-id=\"ACNTV.cm@SD\" tvg-logo=\"https://i.imgur.com/aZyKsyN.png\" group-title=\"News\",ACN TV (1080p)",
     "url": "https://cdn.acnlive.net/LiveApp/streams/hold_the_line.m3u8",
@@ -7762,10 +7770,10 @@
   {
     "lang": "English",
     "category": "Kids",
-    "extinf": "#EXTINF:-1 tvg-id=\"CartoonNetworkAsia.sg@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Animation;Kids\",Cartoon Network Asia (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"CartoonNetworkAsia.sg@HD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Animation;Kids\",Cartoon Network Asia HD (720p)",
     "url": "https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8",
-    "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Animation;Kids\",Cartoon Network Asia (720p)",
-    "tvg_id": "CartoonNetworkAsia.sg@SD"
+    "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Animation;Kids\",Cartoon Network Asia HD (720p)",
+    "tvg_id": "CartoonNetworkAsia.sg@HD"
   },
   {
     "lang": "English",
@@ -7786,10 +7794,10 @@
   {
     "lang": "English",
     "category": "Kids",
-    "extinf": "#EXTINF:-1 tvg-id=\"CartoonitoAsia.sg@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Animation;Kids\",Cartoonito Asia (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"CartoonitoAsia.sg@HD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Animation;Kids\",Cartoonito Asia HD (720p)",
     "url": "http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8",
-    "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Animation;Kids\",Cartoonito Asia (720p)",
-    "tvg_id": "CartoonitoAsia.sg@SD"
+    "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Animation;Kids\",Cartoonito Asia HD (720p)",
+    "tvg_id": "CartoonitoAsia.sg@HD"
   },
   {
     "lang": "English",
@@ -18234,7 +18242,7 @@
   {
     "lang": "English",
     "category": "Others",
-    "extinf": "#EXTINF:-1 tvg-id=\"PlusTLT.bo@SD\" tvg-logo=\"\" group-title=\"Undefined\",Plus TLT (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"PlusTLT.bo@SD\" tvg-logo=\"https://plustlt.tv/wp-content/uploads/2026/07/cropped-PLUSTLT_LOGO-2.png\" group-title=\"Undefined\",Plus TLT (720p)",
     "url": "http://190.181.61.93:8000/play/a007/index.m3u8",
     "name": "Plus TLT (720p)",
     "tvg_id": "PlusTLT.bo@SD"
@@ -21594,6 +21602,14 @@
   {
     "lang": "English",
     "category": "Sports",
+    "extinf": "#EXTINF:-1 tvg-id=\"SportsFirstTV.us@SD\" tvg-logo=\"https://i.imgur.com/Vxnwrjm.png\" group-title=\"Sports\",Sports First TV (1080p)",
+    "url": "https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8",
+    "name": "Sports First TV (1080p)",
+    "tvg_id": "SportsFirstTV.us@SD"
+  },
+  {
+    "lang": "English",
+    "category": "Sports",
     "extinf": "#EXTINF:-1 tvg-id=\"SportsGrid.us@SD\" tvg-logo=\"https://i.imgur.com/ulGKX30.png\" group-title=\"Sports\",SportsGrid (1080p)",
     "url": "https://sportsgrid-tribal.amagi.tv/playlist.m3u8",
     "name": "SportsGrid (1080p)",
@@ -23970,9 +23986,9 @@
   {
     "lang": "English",
     "category": "Others",
-    "extinf": "#EXTINF:-1 tvg-id=\"TV3.gh@SD\" tvg-logo=\"https://i.imgur.com/8t967Hq.png\" http-referrer=\"https://liveghanatv.com/\" group-title=\"Undefined\",TV3 (Ghana) (540p)",
-    "url": "https://g2qd3exjy7an-hls-live.5centscdn.com/webtv3/ghanatv.stream/playlist.m3u8",
-    "name": "TV3 (Ghana) (540p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"TV3.gh@SD\" tvg-logo=\"https://i.imgur.com/8t967Hq.png\" group-title=\"Undefined\",TV3 (Ghana) (1080p)",
+    "url": "https://cdn.adesaplus.com/TV3/index.m3u8",
+    "name": "TV3 (Ghana) (1080p)",
     "tvg_id": "TV3.gh@SD"
   },
   {
