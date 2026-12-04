@@ -2601,14 +2601,6 @@
   },
   {
     "lang": "Hindi",
-    "category": "Movies",
-    "extinf": "#EXTINF:-1 tvg-id=\"ZeeCinema.in@APAC\" tvg-logo=\"https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png\" group-title=\"Movies\",Zee Cinema APAC (720p)",
-    "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeCinemaAPAC.m3u8",
-    "name": "Zee Cinema APAC (720p)",
-    "tvg_id": "ZeeCinema.in@APAC"
-  },
-  {
-    "lang": "Hindi",
     "category": "Others",
     "extinf": "#EXTINF:-1 tvg-id=\"ZeeComedyNation.in@HD\" tvg-logo=\"https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN2100002GD_20260325T012327SQUARE.png\" group-title=\"Comedy\",Zee Comedy Nation (1080p)",
     "url": "https://amg00862-amg00862c5-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c5-amgplt0173/playlist.m3u8",
@@ -7986,9 +7978,9 @@
   {
     "lang": "English",
     "category": "Others",
-    "extinf": "#EXTINF:-1 tvg-id=\"CCTV4America.cn@SD\" tvg-logo=\"https://i.imgur.com/gBbLyqh.png\" group-title=\"General\",CCTV-4 America",
-    "url": "https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8",
-    "name": "CCTV-4 America",
+    "extinf": "#EXTINF:-1 tvg-id=\"CCTV4America.cn@SD\" tvg-logo=\"https://i.imgur.com/gBbLyqh.png\" group-title=\"General\",CCTV-4 America (576p)",
+    "url": "https://cdnbarinas.tvzamora.com/cctv/index.m3u8",
+    "name": "CCTV-4 America (576p)",
     "tvg_id": "CCTV4America.cn@SD"
   },
   {
@@ -12474,9 +12466,9 @@
   {
     "lang": "English",
     "category": "Others",
-    "extinf": "#EXTINF:-1 tvg-id=\"HBOSignatureLatinAmerica.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18\" group-title=\"Undefined\",HBO Signature Latin America",
-    "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/hbosignature.stream/chunks.m3u8",
-    "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18\" group-title=\"Undefined\",HBO Signature Latin America",
+    "extinf": "#EXTINF:-1 tvg-id=\"HBOSignatureLatinAmerica.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png\" http-user-agent=\"Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36\" group-title=\"Undefined\",HBO Signature Latin America (1080p)",
+    "url": "https://cdnbarinas.tvzamora.com/hbosignature/index.m3u8",
+    "name": "like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36\" group-title=\"Undefined\",HBO Signature Latin America (1080p)",
     "tvg_id": "HBOSignatureLatinAmerica.us@SD"
   },
   {
@@ -14986,9 +14978,9 @@
   {
     "lang": "English",
     "category": "Music",
-    "extinf": "#EXTINF:-1 tvg-id=\"Mezzo.fr@SD\" tvg-logo=\"https://i.imgur.com/auNdGeW.png\" group-title=\"Music\",Mezzo (576p)",
-    "url": "http://s7.merlive.am/Mezzo/index.m3u8",
-    "name": "Mezzo (576p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"Mezzo.fr@SD\" tvg-logo=\"https://i.imgur.com/auNdGeW.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Music\",Mezzo",
+    "url": "http://92.180.26.103/stream/62/index.m3u8",
+    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Music\",Mezzo",
     "tvg_id": "Mezzo.fr@SD"
   },
   {
@@ -15494,6 +15486,14 @@
     "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionmystery-tablo/playlist.m3u8",
     "name": "MovieSphere Gold WFXT (1080p)",
     "tvg_id": "MovieSphereGold.us@WFXT"
+  },
+  {
+    "lang": "English",
+    "category": "Sports",
+    "extinf": "#EXTINF:-1 tvg-id=\"MpiraTV.mw@SD\" tvg-logo=\"https://i.imgur.com/n9RQLIM.jpg\" group-title=\"Sports\",Mpira TV (1080p)",
+    "url": "https://dm5q5evajzvnz.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-svz5xbnmxjdsz/93a2b497-526d-4838-8e13-a059766eecb5/0.m3u8",
+    "name": "Mpira TV (1080p)",
+    "tvg_id": "MpiraTV.mw@SD"
   },
   {
     "lang": "English",
@@ -16739,7 +16739,7 @@
     "lang": "English",
     "category": "Kids",
     "extinf": "#EXTINF:-1 tvg-id=\"Nickelodeon.ru@SD\" tvg-logo=\"https://i.imgur.com/w8iE8dV.png\" group-title=\"Kids\",Nickelodeon (Russia) (576p)",
-    "url": "http://s7.merlive.am/Nickelodeon/index.m3u8",
+    "url": "http://stream.mcquack.net/443/index.m3u8",
     "name": "Nickelodeon (Russia) (576p)",
     "tvg_id": "Nickelodeon.ru@SD"
   },
@@ -17574,6 +17574,14 @@
     "url": "https://cpcdn.azureedge.net/PASCOCOFLLIVE1/PASCOCOFLLIVE1/playlist.m3u8",
     "name": "Pasco TV (480p)",
     "tvg_id": "PascoTV.us@SD"
+  },
+  {
+    "lang": "English",
+    "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"PatefonaTV.il@SD\" tvg-logo=\"https://patefona.com/img/icon-512.png\" group-title=\"Classic;Culture\",Patefona TV (720p)",
+    "url": "https://tv.patefona.com/tv/live.m3u8",
+    "name": "Patefona TV (720p)",
+    "tvg_id": "PatefonaTV.il@SD"
   },
   {
     "lang": "English",
@@ -24386,10 +24394,34 @@
   {
     "lang": "English",
     "category": "Movies",
+    "extinf": "#EXTINF:-1 tvg-id=\"ViasatKino.ua@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Movies\",Viasat Kino (Ukraine)",
+    "url": "http://138.201.201.47/playlist.php?id=viasat_kino",
+    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Movies\",Viasat Kino (Ukraine)",
+    "tvg_id": "ViasatKino.ua@SD"
+  },
+  {
+    "lang": "English",
+    "category": "Movies",
     "extinf": "#EXTINF:-1 tvg-id=\"ViasatKino.ua@Balkan\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg\" group-title=\"Movies\",Viasat Kino (Ukraine) Balkan (1080p)",
     "url": "http://176.61.157.250/TV1000/index.m3u8",
     "name": "Viasat Kino (Ukraine) Balkan (1080p)",
     "tvg_id": "ViasatKino.ua@Balkan"
+  },
+  {
+    "lang": "English",
+    "category": "Movies",
+    "extinf": "#EXTINF:-1 tvg-id=\"ViasatKinoAction.ua@SD\" tvg-logo=\"https://i.imgur.com/HwsNIDK.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Movies\",Viasat Kino Action",
+    "url": "http://138.201.201.47/playlist.php?id=viasat_action",
+    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Movies\",Viasat Kino Action",
+    "tvg_id": "ViasatKinoAction.ua@SD"
+  },
+  {
+    "lang": "English",
+    "category": "Movies",
+    "extinf": "#EXTINF:-1 tvg-id=\"ViasatKinoComedy.ua@SD\" tvg-logo=\"https://i.imgur.com/qVYt8kP.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Comedy;Movies\",Viasat Kino Comedy",
+    "url": "http://138.201.201.47/playlist.php?id=viasat_comedy",
+    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Comedy;Movies\",Viasat Kino Comedy",
+    "tvg_id": "ViasatKinoComedy.ua@SD"
   },
   {
     "lang": "English",
