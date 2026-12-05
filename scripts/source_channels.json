@@ -5042,6 +5042,14 @@
   {
     "lang": "English",
     "category": "Entertainment",
+    "extinf": "#EXTINF:-1 tvg-id=\"AdultSwim.us@East\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png\" group-title=\"Entertainment\",Adult Swim (1080p) [Not 24/7;Geo-blocked]",
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8",
+    "name": "Adult Swim (1080p) [Not 24/7;Geo-blocked]",
+    "tvg_id": "AdultSwim.us@East"
+  },
+  {
+    "lang": "English",
+    "category": "Entertainment",
     "extinf": "#EXTINF:-1 tvg-id=\"AdultSwim.us@West\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png\" group-title=\"Entertainment\",Adult Swim West [Not 24/7;Geo-blocked]",
     "url": "https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_1_5128000.m3u8",
     "name": "Adult Swim West [Not 24/7;Geo-blocked]",
@@ -8938,6 +8946,14 @@
   {
     "lang": "English",
     "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"ComedyCentral.us@East\" tvg-logo=\"https://images.pluto.tv/channels/64f8a408bd341e000818fcda/colorLogoPNG.png\" group-title=\"Comedy\",Comedy Central (United States) (1080p)",
+    "url": "http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8",
+    "name": "Comedy Central (United States) (1080p)",
+    "tvg_id": "ComedyCentral.us@East"
+  },
+  {
+    "lang": "English",
+    "category": "Others",
     "extinf": "#EXTINF:-1 tvg-id=\"ComedyCentral.us@CA\" tvg-logo=\"https://images.pluto.tv/channels/64f8a408bd341e000818fcda/colorLogoPNG.png\" group-title=\"Comedy\",Comedy Central (United States) CA",
     "url": "https://jmp2.uk/plu-64f8a408bd341e000818fcda.m3u8",
     "name": "Comedy Central (United States) CA",
@@ -9878,6 +9894,14 @@
     "url": "http://125.227.210.55:1004/VideoInput/play.ts",
     "name": "Discovery Asia Taiwan (1080p)",
     "tvg_id": "DiscoveryAsiaTaiwan.tw@SD"
+  },
+  {
+    "lang": "English",
+    "category": "Entertainment",
+    "extinf": "#EXTINF:-1 tvg-id=\"DiscoveryChannel.us@East\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png\" group-title=\"Entertainment\",Discovery Channel (United States) (1080p)",
+    "url": "http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8",
+    "name": "Discovery Channel (United States) (1080p)",
+    "tvg_id": "DiscoveryChannel.us@East"
   },
   {
     "lang": "English",
@@ -15074,10 +15098,10 @@
   {
     "lang": "English",
     "category": "Others",
-    "extinf": "#EXTINF:-1 tvg-id=\"MindanowNetworkTV.ph@HD\" tvg-logo=\"https://i.imgur.com/xBlYirh.jpeg\" group-title=\"General\",Mindanow Network TV (1080p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"MindanowNetwork.ph@HD\" tvg-logo=\"https://i.imgur.com/xBlYirh.jpeg\" group-title=\"General\",Mindanow Network (1080p)",
     "url": "https://cdn.vegasplus.us/vegas/mmn01/playlist.m3u8",
-    "name": "Mindanow Network TV (1080p)",
-    "tvg_id": "MindanowNetworkTV.ph@HD"
+    "name": "Mindanow Network (1080p)",
+    "tvg_id": "MindanowNetwork.ph@HD"
   },
   {
     "lang": "English",
