@@ -314,9 +314,9 @@
   {
     "lang": "Hindi",
     "category": "Music",
-    "extinf": "#EXTINF:-1 tvg-id=\"B4UMusic.in@India\" tvg-logo=\"https://dtil.tmsimg.com/assets/s158141_ld_h15_aa.png?lock=720x540\" group-title=\"Music\",B4U Music (1080p)",
-    "url": "https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8",
-    "name": "B4U Music (1080p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"B4UMusic.in@India\" tvg-logo=\"https://dtil.tmsimg.com/assets/s158141_ld_h15_aa.png?lock=720x540\" group-title=\"Music\",B4U Music (576p)",
+    "url": "http://66.102.126.10:8000/play/a01e/index.m3u8",
+    "name": "B4U Music (576p)",
     "tvg_id": "B4UMusic.in@India"
   },
   {
@@ -330,9 +330,9 @@
   {
     "lang": "Hindi",
     "category": "Music",
-    "extinf": "#EXTINF:-1 tvg-id=\"BalleBalle.in@HD\" tvg-logo=\"https://jiotvimages.cdn.jio.com/dare_images/images/Balle_Balle_TV.png\" group-title=\"Music\",Balle Balle HD (720p)",
-    "url": "https://mcncdndigital.com/balleballetv/index.m3u8",
-    "name": "Balle Balle HD (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"BalleBalle.in@HD\" tvg-logo=\"https://jiotvimages.cdn.jio.com/dare_images/images/Balle_Balle_TV.png\" group-title=\"Music\",Balle Balle HD (1080p)",
+    "url": "https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8",
+    "name": "Balle Balle HD (1080p)",
     "tvg_id": "BalleBalle.in@HD"
   },
   {
@@ -518,6 +518,14 @@
     "url": "https://manatv.akamaized.net/090823/smil:ristheyamerica.smil/playlist.m3u8",
     "name": "Colors Rishtey Americas (396p)",
     "tvg_id": "ColorsRishteyAmericas.in@SD"
+  },
+  {
+    "lang": "Hindi",
+    "category": "Music",
+    "extinf": "#EXTINF:-1 tvg-id=\"CTV.in@SD\" tvg-logo=\"https://d3jnkp3lrs2hd5.cloudfront.net/images/320x180/38fc08d3-8427-4330-b42e-23e92744c146.jpg\" group-title=\"Music\",CTV (India) (1080p)",
+    "url": "https://stream.ottlive.co.in/ctv/index.m3u8",
+    "name": "CTV (India) (1080p)",
+    "tvg_id": "CTV.in@SD"
   },
   {
     "lang": "Hindi",
@@ -754,9 +762,9 @@
   {
     "lang": "Hindi",
     "category": "Entertainment",
-    "extinf": "#EXTINF:-1 tvg-id=\"E24.in@SD\" tvg-logo=\"https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_E24/images/LOGO_HD/image.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"Entertainment\",E 24 (576p)",
-    "url": "https://fta.ektv.in/live/159/master.m3u8",
-    "name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"Entertainment\",E 24 (576p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"E24.in@SD\" tvg-logo=\"https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_E24/images/LOGO_HD/image.png\" group-title=\"Entertainment\",E 24 (720p)",
+    "url": "https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c2-amgplt0016/playlist.m3u8",
+    "name": "E 24 (720p)",
     "tvg_id": "E24.in@SD"
   },
   {
@@ -2598,6 +2606,14 @@
     "url": "https://amg00862-amg00862c8-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c8-amgplt0173/playlist.m3u8",
     "name": "Zee Cine Classic (1080p)",
     "tvg_id": "ZeeCineClassic.in@SD"
+  },
+  {
+    "lang": "Hindi",
+    "category": "Movies",
+    "extinf": "#EXTINF:-1 tvg-id=\"ZeeCinema.in@HD\" tvg-logo=\"https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png\" group-title=\"Movies\",Zee Cinema HD (1080p)",
+    "url": "https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8",
+    "name": "Zee Cinema HD (1080p)",
+    "tvg_id": "ZeeCinema.in@HD"
   },
   {
     "lang": "Hindi",
@@ -5054,6 +5070,30 @@
     "url": "https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_1_5128000.m3u8",
     "name": "Adult Swim West [Not 24/7;Geo-blocked]",
     "tvg_id": "AdultSwim.us@West"
+  },
+  {
+    "lang": "English",
+    "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"AdultSwimBlackJesus.us@SD\" tvg-logo=\"https://i.imgur.com/QWzEK8i.png\" group-title=\"Series\",Adult Swim Black Jesus (1080p) [Not 24/7;Geo-blocked]",
+    "url": "https://adultswim-vodlive.cdn.turner.com/live/black-jesus/stream.m3u8",
+    "name": "Adult Swim Black Jesus (1080p) [Not 24/7;Geo-blocked]",
+    "tvg_id": "AdultSwimBlackJesus.us@SD"
+  },
+  {
+    "lang": "English",
+    "category": "Kids",
+    "extinf": "#EXTINF:-1 tvg-id=\"AdultSwimPrimal.us@SD\" tvg-logo=\"https://i.imgur.com/fRysIrL.png\" group-title=\"Animation\",Adult Swim Primal (1080p) [Not 24/7]",
+    "url": "https://adultswim-vodlive.cdn.turner.com/live/primal/stream.m3u8",
+    "name": "Adult Swim Primal (1080p) [Not 24/7]",
+    "tvg_id": "AdultSwimPrimal.us@SD"
+  },
+  {
+    "lang": "English",
+    "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"AdultSwimTheEricAndreShow.us@SD\" tvg-logo=\"https://i.imgur.com/47za7Yq.png\" group-title=\"Series\",Adult Swim The Eric Andre Show (1080p) [Not 24/7;Geo-blocked]",
+    "url": "https://adultswim-vodlive.cdn.turner.com/live/eric-andre/stream.m3u8",
+    "name": "Adult Swim The Eric Andre Show (1080p) [Not 24/7;Geo-blocked]",
+    "tvg_id": "AdultSwimTheEricAndreShow.us@SD"
   },
   {
     "lang": "English",
@@ -7566,6 +7606,14 @@
     "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8",
     "name": "Cartoon Network (United States) [Not 24/7;Geo-blocked]",
     "tvg_id": "CartoonNetwork.us@East"
+  },
+  {
+    "lang": "English",
+    "category": "Kids",
+    "extinf": "#EXTINF:-1 tvg-id=\"CartoonNetwork.us@HDEast\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png\" group-title=\"Animation;Kids\",Cartoon Network (United States) HD East (1080p) [Not 24/7;Geo-blocked]",
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8",
+    "name": "Cartoon Network (United States) HD East (1080p) [Not 24/7;Geo-blocked]",
+    "tvg_id": "CartoonNetwork.us@HDEast"
   },
   {
     "lang": "English",
@@ -10809,6 +10857,14 @@
   },
   {
     "lang": "English",
+    "category": "Sports",
+    "extinf": "#EXTINF:-1 tvg-id=\"F1Channel.ie@US\" tvg-logo=\"https://i.imgur.com/cjXzWsI.png\" group-title=\"Sports\",F1 Channel",
+    "url": "https://zzytv.ddns.net/stream/US-FORMULA-1-ENG.ts",
+    "name": "F1 Channel",
+    "tvg_id": "F1Channel.ie@US"
+  },
+  {
+    "lang": "English",
     "category": "Others",
     "extinf": "#EXTINF:-1 tvg-id=\"FailArmy.us@US\" tvg-logo=\"https://i.imgur.com/VIpQJxL.png\" group-title=\"Comedy\",FailArmy (720p)",
     "url": "https://failarmy-international-au.samsung.wurl.tv/playlist.m3u8",
@@ -11657,6 +11713,14 @@
   },
   {
     "lang": "English",
+    "category": "Kids",
+    "extinf": "#EXTINF:-1 tvg-id=\"FreeStuff.us@SD\" tvg-logo=\"https://31u.duckdns.org/logo\" group-title=\"Animation\",Free Stuff (576p) [Not 24/7]",
+    "url": "https://31u.duckdns.org/hls/stream.m3u8",
+    "name": "Free Stuff (576p) [Not 24/7]",
+    "tvg_id": "FreeStuff.us@SD"
+  },
+  {
+    "lang": "English",
     "category": "Entertainment",
     "extinf": "#EXTINF:-1 tvg-id=\"FreebieTV.us@SD\" tvg-logo=\"https://i.imgur.com/KbmXdjm.png\" group-title=\"Entertainment\",Freebie TV (720p) [Not 24/7]",
     "url": "https://d1h1d6qoy9vnra.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/Freebie-Plex/187.m3u8",
@@ -12282,9 +12346,9 @@
   {
     "lang": "English",
     "category": "Devotional",
-    "extinf": "#EXTINF:-1 tvg-id=\"GuadalupeMedia.bz@SD\" tvg-logo=\"https://i.imgur.com/EfaOwRE.png\" group-title=\"Religious\",Guadalupe Media (720p)",
-    "url": "https://streamer1.nexgen.bz/GUADALUPE_MEDIA/index.m3u8",
-    "name": "Guadalupe Media (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"GuadalupeMedia.bz@SD\" tvg-logo=\"https://i.imgur.com/EfaOwRE.png\" group-title=\"Religious\",Guadalupe Media (1080p)",
+    "url": "https://guadalupemedia.com/nextgen/GUADALUPE_MEDIA/index.m3u8",
+    "name": "Guadalupe Media (1080p)",
     "tvg_id": "GuadalupeMedia.bz@SD"
   },
   {
@@ -13710,6 +13774,14 @@
     "url": "https://reflect-kcat-live.cablecast.tv/live-2/live/live.m3u8",
     "name": "KCAT (1080p)",
     "tvg_id": "KCAT.us@SD"
+  },
+  {
+    "lang": "English",
+    "category": "Movies",
+    "extinf": "#EXTINF:-1 tvg-id=\"KCM.sg@SD\" tvg-logo=\"https://jiotvimages.cdn.jio.com/dare_images/images/KCM.png\" group-title=\"Entertainment;Movies\",KCM",
+    "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8",
+    "name": "KCM",
+    "tvg_id": "KCM.sg@SD"
   },
   {
     "lang": "English",
@@ -19401,14 +19473,6 @@
   },
   {
     "lang": "English",
-    "category": "Sports",
-    "extinf": "#EXTINF:-1 tvg-id=\"Racingcom.au@SD\" tvg-logo=\"https://i.imgur.com/Q55HX1O.png\" group-title=\"Sports\",Racing.com (720p)",
-    "url": "https://racingvic-i.akamaized.net/hls/live/598695/racingvic/index1500.m3u8",
-    "name": "Racing.com (720p)",
-    "tvg_id": "Racingcom.au@SD"
-  },
-  {
-    "lang": "English",
     "category": "Others",
     "extinf": "#EXTINF:-1 tvg-id=\"RadaTV.ua@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Rada_TV_%282021%29.svg/960px-Rada_TV_%282021%29.svg.png\" group-title=\"Legislative\",Rada TV (720p)",
     "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8",
@@ -20694,6 +20758,14 @@
     "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8",
     "name": "like Gecko) Chrome/155.0.0.0 Safari/537.36\" group-title=\"Sports\",Sky Sports F1 (720p)",
     "tvg_id": "SkySportsF1.uk@SD"
+  },
+  {
+    "lang": "English",
+    "category": "Sports",
+    "extinf": "#EXTINF:-1 tvg-id=\"SkySportsFootball.uk@SD\" tvg-logo=\"https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3838.png\" group-title=\"Sports\",Sky Sports Football",
+    "url": "https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts",
+    "name": "Sky Sports Football",
+    "tvg_id": "SkySportsFootball.uk@SD"
   },
   {
     "lang": "English",
@@ -26099,14 +26171,6 @@
     "lang": "Hindi",
     "category": "Music",
     "extinf": "#EXTINF:-1 tvg-id=\"B4UMusic.in@India\",B4U Music (576p)",
-    "url": "http://66.102.126.10:8000/play/a01e/index.m3u8",
-    "name": "B4U Music (576p)",
-    "tvg_id": "B4UMusic.in@India"
-  },
-  {
-    "lang": "Hindi",
-    "category": "Music",
-    "extinf": "#EXTINF:-1 tvg-id=\"B4UMusic.in@India\",B4U Music (576p)",
     "url": "http://163.61.226.31:9981/stream/channelid/494430938?profile=pass",
     "name": "B4U Music (576p)",
     "tvg_id": "B4UMusic.in@India"
@@ -26190,6 +26254,14 @@
     "url": "https://streams.tangotv.in/BALLEBALLE/ORIGIN/index.m3u8",
     "name": "Balle Balle (576p)",
     "tvg_id": "BalleBalle.in@SD"
+  },
+  {
+    "lang": "Hindi",
+    "category": "Music",
+    "extinf": "#EXTINF:-1 tvg-id=\"BalleBalle.in@HD\",Balle Balle HD (720p)",
+    "url": "https://mcncdndigital.com/balleballetv/index.m3u8",
+    "name": "Balle Balle HD (720p)",
+    "tvg_id": "BalleBalle.in@HD"
   },
   {
     "lang": "Hindi",
@@ -26878,6 +26950,14 @@
     "url": "https://stream.ottlive.co.in/dnnnews/index.m3u8",
     "name": "DNN (576p)",
     "tvg_id": "DNN.in@SD"
+  },
+  {
+    "lang": "Hindi",
+    "category": "Entertainment",
+    "extinf": "#EXTINF:-1 tvg-id=\"E24.in@SD\",E 24 (576p)",
+    "url": "https://fta.ektv.in/live/159/master.m3u8",
+    "name": "E 24 (576p)",
+    "tvg_id": "E24.in@SD"
   },
   {
     "lang": "Hindi",
@@ -30342,6 +30422,46 @@
     "url": "https://mumbai-edge.smartplaytv.in/Zoom/index.m3u8",
     "name": "Zoom (576p)",
     "tvg_id": "Zoom.in@SD"
+  },
+  {
+    "lang": "Hindi",
+    "category": "News",
+    "extinf": "#EXTINF:-1 tvg-id=\"NDTVIndia.in@SD\",NDTV India (576p)",
+    "url": "http://58.147.140.106:8000/play/a0fn/index.m3u8",
+    "name": "NDTV India (576p)",
+    "tvg_id": "NDTVIndia.in@SD"
+  },
+  {
+    "lang": "Hindi",
+    "category": "Entertainment",
+    "extinf": "#EXTINF:-1 tvg-id=\"SRKTV.in@SD\",SRK TV (720p)",
+    "url": "https://srktv.net/srktvhls/cdnlive_srktv_720/index.m3u8",
+    "name": "SRK TV (720p)",
+    "tvg_id": "SRKTV.in@SD"
+  },
+  {
+    "lang": "Hindi",
+    "category": "Devotional",
+    "extinf": "#EXTINF:-1 tvg-id=\"ChannelDivya.in@SD\",Channel Divya (576p)",
+    "url": "https://mcncdndigital.com/Divya/livestream/playlist.m3u8",
+    "name": "Channel Divya (576p)",
+    "tvg_id": "ChannelDivya.in@SD"
+  },
+  {
+    "lang": "Hindi",
+    "category": "Music",
+    "extinf": "#EXTINF:-1 tvg-id=\"BalleBalle.in@HD\",Balle Balle HD (1080p)",
+    "url": "https://mcncdndigital.com/BalleBalleTV/livestream/playlist.m3u8",
+    "name": "Balle Balle HD (1080p)",
+    "tvg_id": "BalleBalle.in@HD"
+  },
+  {
+    "lang": "Hindi",
+    "category": "Music",
+    "extinf": "#EXTINF:-1 tvg-id=\"BalleBalle.in@HD\",Balle Balle HD (1080p)",
+    "url": "https://mcncdndigital.com/BalleBalle/livestream/playlist.m3u8",
+    "name": "Balle Balle HD (1080p)",
+    "tvg_id": "BalleBalle.in@HD"
   },
   {
     "lang": "Urdu",
