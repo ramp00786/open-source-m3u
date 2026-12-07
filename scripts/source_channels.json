@@ -2145,14 +2145,6 @@
   },
   {
     "lang": "Hindi",
-    "category": "Sports",
-    "extinf": "#EXTINF:-1 tvg-id=\"SonySportsTen3Hindi.in@SD\" tvg-logo=\"https://dtil.tmsimg.com/assets/GNLZZGG0025TCMR.png?lock=720x540\" group-title=\"Sports\",Sony Sports Ten 3 Hindi (1080p)",
-    "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8",
-    "name": "Sony Sports Ten 3 Hindi (1080p)",
-    "tvg_id": "SonySportsTen3Hindi.in@SD"
-  },
-  {
-    "lang": "Hindi",
     "category": "Movies",
     "extinf": "#EXTINF:-1 tvg-id=\"SouthStation.in@HD\" tvg-logo=\"https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3800008CX_20260325T012316SQUARE.png\" group-title=\"Movies\",South Station (1080p)",
     "url": "https://cc-yw7ztecy8do3q.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yw7ztecy8do3q/SS_IN.m3u8",
@@ -4486,6 +4478,14 @@
     "url": "https://stream.sen-gt.com/A2itv/myStream/playlist.m3u8",
     "name": "A2i TV (1080p)",
     "tvg_id": "A2iTV.it@SD"
+  },
+  {
+    "lang": "English",
+    "category": "News",
+    "extinf": "#EXTINF:-1 tvg-id=\"ANews.tr@SD\" tvg-logo=\"https://i.imgur.com/6tWCzTp.png\" group-title=\"News\",A News (1080p)",
+    "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8",
+    "name": "A News (1080p)",
+    "tvg_id": "ANews.tr@SD"
   },
   {
     "lang": "English",
@@ -10266,6 +10266,14 @@
   {
     "lang": "English",
     "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"DondeDieuTV.ng@SD\" tvg-logo=\"https://fan-club-cine.dondedieu.live/assets/logo-tsA66aHQ.jpg\" group-title=\"General\",Don de Dieu TV (1080p)",
+    "url": "https://live.aloreisdigilab.com/master.m3u8",
+    "name": "Don de Dieu TV (1080p)",
+    "tvg_id": "DondeDieuTV.ng@SD"
+  },
+  {
+    "lang": "English",
+    "category": "Others",
     "extinf": "#EXTINF:-1 tvg-id=\"DontTellTheBride.uk@SD\" tvg-logo=\"https://i.imgur.com/h0bc3Fa.png\" group-title=\"Series\",Don't Tell The Bride (1080p)",
     "url": "https://amg00426-lds-amg00426c15-samsung-au-3684.playouts.now.amagi.tv/playlist.m3u8",
     "name": "Don't Tell The Bride (1080p)",
@@ -10762,10 +10770,18 @@
   {
     "lang": "English",
     "category": "Sports",
-    "extinf": "#EXTINF:-1 tvg-id=\"Eurosport.fr@Asia\" tvg-logo=\"https://i.imgur.com/s4jDnJh.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Sports\",Eurosport",
+    "extinf": "#EXTINF:-1 tvg-id=\"Eurosport.fr@Asia\" tvg-logo=\"https://i.imgur.com/s4jDnJh.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Sports\",Eurosport (France)",
     "url": "http://103.253.74.210:7070/stream/122/index.m3u8",
-    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Sports\",Eurosport",
+    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Sports\",Eurosport (France)",
     "tvg_id": "Eurosport.fr@Asia"
+  },
+  {
+    "lang": "English",
+    "category": "Sports",
+    "extinf": "#EXTINF:-1 tvg-id=\"Eurosport.no@SD\" tvg-logo=\"https://i.imgur.com/zrvkTRL.png\" group-title=\"Sports\",Eurosport (Norway)",
+    "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=330188485",
+    "name": "Eurosport (Norway)",
+    "tvg_id": "Eurosport.no@SD"
   },
   {
     "lang": "English",
@@ -16858,6 +16874,14 @@
   {
     "lang": "English",
     "category": "Kids",
+    "extinf": "#EXTINF:-1 tvg-id=\"NickelodeonAsia.sg@HD\" tvg-logo=\"https://i.imgur.com/E84jnP8.png\" group-title=\"Kids\",Nickelodeon Asia HD (1080i)",
+    "url": "http://217.131.2.164:9999/stream/test/nickth/master.m3u8",
+    "name": "Nickelodeon Asia HD (1080i)",
+    "tvg_id": "NickelodeonAsia.sg@HD"
+  },
+  {
+    "lang": "English",
+    "category": "Kids",
     "extinf": "#EXTINF:-1 tvg-id=\"NickelodeonAsia.sg@Indonesia\" tvg-logo=\"https://i.imgur.com/E84jnP8.png\" group-title=\"Kids\",Nickelodeon Asia Indonesia (720p)",
     "url": "http://103.165.207.108:8000/play/a00v/index.m3u8",
     "name": "Nickelodeon Asia Indonesia (720p)",
@@ -16870,6 +16894,14 @@
     "url": "https://jmp2.uk/plu-5d8d08395f39465da6fb3ec4.m3u8",
     "name": "Nickelodeon en espanol",
     "tvg_id": "Nickelodeonenespanol.us@SD"
+  },
+  {
+    "lang": "English",
+    "category": "Kids",
+    "extinf": "#EXTINF:-1 tvg-id=\"NickelodeonGlobal.uk@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png\" group-title=\"Kids\",Nickelodeon Global (576p)",
+    "url": "http://62.210.114.45:4321/stream/nickelodeonruslithuania/master.m3u8",
+    "name": "Nickelodeon Global (576p)",
+    "tvg_id": "NickelodeonGlobal.uk@SD"
   },
   {
     "lang": "English",
@@ -19162,6 +19194,14 @@
   {
     "lang": "English",
     "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"PPPTV.ke@SD\" tvg-logo=\"https://i.imgur.com/m0Qdisc.png\" group-title=\"Undefined\",PPP TV (1080p)",
+    "url": "https://video.pppfan.com/hls/master.m3u8",
+    "name": "PPP TV (1080p)",
+    "tvg_id": "PPPTV.ke@SD"
+  },
+  {
+    "lang": "English",
+    "category": "Others",
     "extinf": "#EXTINF:-1 tvg-id=\"PraiseTV.pk@SD\" tvg-logo=\"https://i.imgur.com/T9fIdLs.png\" group-title=\"Undefined\",Praise TV (720p)",
     "url": "https://livecdn.live247stream.com/praise/tv/playlist.m3u8",
     "name": "Praise TV (720p)",
@@ -20158,14 +20198,6 @@
     "url": "https://ryanandfriends-samsungau.amagi.tv/playlist.m3u8",
     "name": "Ryan and Friends (1080p)",
     "tvg_id": "RyanandFriends.us@SD"
-  },
-  {
-    "lang": "English",
-    "category": "Sports",
-    "extinf": "#EXTINF:-1 tvg-id=\"SSport2.tr@SD\" tvg-logo=\"https://i.imgur.com/2jIItAy.png\" group-title=\"Sports\",S Sport 2",
-    "url": "https://bcovlive-a.akamaihd.net/29c60f23ea4840ba8726925a77fcfd0b/eu-central-1/6415845530001/profile_0/chunklist.m3u8",
-    "name": "S Sport 2",
-    "tvg_id": "SSport2.tr@SD"
   },
   {
     "lang": "English",
@@ -21886,14 +21918,6 @@
     "url": "http://185.246.209.113/T+E/index.m3u8",
     "name": "T+E (720p)",
     "tvg_id": "TPlusE.ca@SD"
-  },
-  {
-    "lang": "English",
-    "category": "Others",
-    "extinf": "#EXTINF:-1 tvg-id=\"TaiwanPlusTV.tw@SD\" tvg-logo=\"https://jiotvimages.cdn.jio.com/dare_images/images/Taiwan_Plus.png\" group-title=\"Undefined\",Taiwan Plus TV (1080p)",
-    "url": "https://bcovlive-a.akamaihd.net/rce33d845cb9e42dfa302c7ac345f7858/ap-northeast-1/6282251407001/playlist.m3u8",
-    "name": "Taiwan Plus TV (1080p)",
-    "tvg_id": "TaiwanPlusTV.tw@SD"
   },
   {
     "lang": "English",
