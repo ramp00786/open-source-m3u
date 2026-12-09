@@ -6075,7 +6075,7 @@
     "lang": "English",
     "category": "Movies",
     "extinf": "#EXTINF:-1 tvg-id=\"AXNBlack.us@Romania\" tvg-logo=\"https://i.imgur.com/Peo1QiZ.png\" group-title=\"Movies\",AXN Black (United States) Romania (576i)",
-    "url": "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/axyblack/usergenrxi6s93hs2.m3u8",
+    "url": "http://92.83.151.161:8808/play/a053/index.m3u8",
     "name": "AXN Black (United States) Romania (576i)",
     "tvg_id": "AXNBlack.us@Romania"
   },
@@ -6098,9 +6098,9 @@
   {
     "lang": "English",
     "category": "Movies",
-    "extinf": "#EXTINF:-1 tvg-id=\"AXNCEE.es@RomaniaHD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png\" group-title=\"Movies\",AXN CEE Romania HD (576i)",
-    "url": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8",
-    "name": "AXN CEE Romania HD (576i)",
+    "extinf": "#EXTINF:-1 tvg-id=\"AXNCEE.es@RomaniaHD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png\" group-title=\"Movies\",AXN CEE Romania HD (1080i)",
+    "url": "http://92.83.151.161:8808/play/a049/index.m3u8",
+    "name": "AXN CEE Romania HD (1080i)",
     "tvg_id": "AXNCEE.es@RomaniaHD"
   },
   {
@@ -8105,6 +8105,14 @@
   },
   {
     "lang": "English",
+    "category": "Music",
+    "extinf": "#EXTINF:-1 tvg-id=\"CelebTVUK.uk@HD\" tvg-logo=\"https://phil.rocks/wp-content/uploads/2026/12/Logo-transparent1.png\" group-title=\"Entertainment;Music\",Celeb TV UK (1080p)",
+    "url": "https://tv.phil.rocks/live/stream.m3u8",
+    "name": "Celeb TV UK (1080p)",
+    "tvg_id": "CelebTVUK.uk@HD"
+  },
+  {
+    "lang": "English",
     "category": "Others",
     "extinf": "#EXTINF:-1 tvg-id=\"CelebritySceneTV.us@SD\" tvg-logo=\"https://i.imgur.com/n36jriB.png\" group-title=\"Undefined\",Celebrity Scene TV (720p)",
     "url": "https://rpn.bozztv.com/gusa/gusa-celebrityscene/index.m3u8",
@@ -10089,6 +10097,14 @@
   },
   {
     "lang": "English",
+    "category": "Entertainment",
+    "extinf": "#EXTINF:-1 tvg-id=\"Diva.ro@HD\" tvg-logo=\"https://i.imgur.com/bgBZgW0.png\" group-title=\"Entertainment\",Diva (1080i)",
+    "url": "http://92.83.151.161:8808/play/a052/index.m3u8",
+    "name": "Diva (1080i)",
+    "tvg_id": "Diva.ro@HD"
+  },
+  {
+    "lang": "English",
     "category": "Education",
     "extinf": "#EXTINF:-1 tvg-id=\"DKN.us@SD\" tvg-logo=\"https://i.imgur.com/DIau0GB.png\" group-title=\"Education\",DKN (1080p)",
     "url": "https://video.oct.dc.gov/out/u/DKN.m3u8",
@@ -11394,6 +11410,14 @@
   {
     "lang": "English",
     "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"FoodNetwork.ro@HD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png\" group-title=\"Cooking\",Food Network (Romania) HD (1080i)",
+    "url": "http://92.83.151.161:8808/play/a050/index.m3u8",
+    "name": "Food Network (Romania) HD (1080i)",
+    "tvg_id": "FoodNetwork.ro@HD"
+  },
+  {
+    "lang": "English",
+    "category": "Others",
     "extinf": "#EXTINF:-1 tvg-id=\"FoodNetwork.us@East\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png\" group-title=\"Cooking\",Food Network (United States) (720p)",
     "url": "http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8",
     "name": "Food Network (United States) (720p)",
@@ -11422,14 +11446,6 @@
     "url": "https://jmp2.uk/plu-56171fafada51f8004c4b40f.m3u8",
     "name": "Forever Kids",
     "tvg_id": "ForeverKids.us@SD"
-  },
-  {
-    "lang": "English",
-    "category": "Sports",
-    "extinf": "#EXTINF:-1 tvg-id=\"Formula1AntenaPlay.ro@SD\" tvg-logo=\"https://assets.antenaplay.ro/2024/02/23/XUKfJwir4MxNeP4nHtG7.png\" group-title=\"Sports\",Formula 1 AntenaPlay (576p) [Not 24/7]",
-    "url": "https://stream1.antenaplay.ro/promo/formula-1-abu-dhabi-04-0612/chunklist.m3u8",
-    "name": "Formula 1 AntenaPlay (576p) [Not 24/7]",
-    "tvg_id": "Formula1AntenaPlay.ro@SD"
   },
   {
     "lang": "English",
@@ -13794,9 +13810,9 @@
   {
     "lang": "English",
     "category": "Others",
-    "extinf": "#EXTINF:-1 tvg-id=\"KBSWorld.kr@SD\" tvg-logo=\"https://i.imgur.com/7DqgELX.png\" http-referrer=\"https://cinerama.uz/\" group-title=\"General\",KBS World (720p)",
-    "url": "https://stream8.cinerama.uz/1448/playlist.m3u8",
-    "name": "KBS World (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"KBSWorld.kr@SD\" tvg-logo=\"https://i.imgur.com/7DqgELX.png\" group-title=\"General\",KBS World (576p)",
+    "url": "http://31.148.48.15/KBS_World/index.m3u8",
+    "name": "KBS World (576p)",
     "tvg_id": "KBSWorld.kr@SD"
   },
   {
@@ -16178,6 +16194,14 @@
   {
     "lang": "English",
     "category": "Documentary",
+    "extinf": "#EXTINF:-1 tvg-id=\"NationalGeographic.ro@HD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png\" group-title=\"Documentary\",National Geographic (Romania) HD (1080i)",
+    "url": "http://92.83.151.161:8808/play/a042/index.m3u8",
+    "name": "National Geographic (Romania) HD (1080i)",
+    "tvg_id": "NationalGeographic.ro@HD"
+  },
+  {
+    "lang": "English",
+    "category": "Documentary",
     "extinf": "#EXTINF:-1 tvg-id=\"NationalGeographic.us@East\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png\" group-title=\"Documentary\",National Geographic (United States) (720p)",
     "url": "http://212.5.144.156:8080/natgeo/index.m3u8",
     "name": "National Geographic (United States) (720p)",
@@ -16762,9 +16786,9 @@
   {
     "lang": "English",
     "category": "Sports",
-    "extinf": "#EXTINF:-1 tvg-id=\"NHLAntenaPlay.ro@SD\" tvg-logo=\"https://assets.antenaplay.ro/2024/10/25/SN0nevshXwKDcZ2Tw1jm.png\" group-title=\"Sports\",NHL AntenaPlay (576p) [Not 24/7]",
-    "url": "https://stream1.antenaplay.ro/promo/nhl-05-0612/chunklist.m3u8",
-    "name": "NHL AntenaPlay (576p) [Not 24/7]",
+    "extinf": "#EXTINF:-1 tvg-id=\"NHLAntenaPlay.ro@SD\" tvg-logo=\"https://assets.antenaplay.ro/2024/10/25/SN0nevshXwKDcZ2Tw1jm.png\" group-title=\"Sports\",NHL AntenaPlay (576i) [Not 24/7]",
+    "url": "https://stream1.antenaplay.ro/promo/nhl-12-1312/chunklist.m3u8",
+    "name": "NHL AntenaPlay (576i) [Not 24/7]",
     "tvg_id": "NHLAntenaPlay.ro@SD"
   },
   {
@@ -19934,6 +19958,14 @@
     "url": "https://rfdtv-jw.cdn.vustreams.com/live/7cba1a3b-318a-4097-8492-374478370b91/live.isml/7cba1a3b-318a-4097-8492-374478370b91.m3u8",
     "name": "RFD-TV",
     "tvg_id": "RFDTV.us@SD"
+  },
+  {
+    "lang": "English",
+    "category": "Movies",
+    "extinf": "#EXTINF:-1 tvg-id=\"RiahTV.us@HD\" tvg-logo=\"https://riahstudio.github.io/riah-tv/logo-512.png\" group-title=\"Classic;Comedy;Movies\",Riah TV (720p)",
+    "url": "https://tv.riahstudio.com/live.m3u8",
+    "name": "Riah TV (720p)",
+    "tvg_id": "RiahTV.us@HD"
   },
   {
     "lang": "English",
@@ -24582,6 +24614,14 @@
     "url": "https://2-fss-2.streamhoster.com/pl_118/204972-1954106-1/playlist.m3u8",
     "name": "W14DK-D 14.2 (720p)",
     "tvg_id": "W14DKD142.us@SD"
+  },
+  {
+    "lang": "English",
+    "category": "Sports",
+    "extinf": "#EXTINF:-1 tvg-id=\"WSport.za@SD\" tvg-logo=\"https://i.imgur.com/K4GDwMp.png\" group-title=\"Sports\",W-Sport",
+    "url": "http://88.212.7.14/live/wsport_atk/index.m3u8",
+    "name": "W-Sport",
+    "tvg_id": "WSport.za@SD"
   },
   {
     "lang": "English",
