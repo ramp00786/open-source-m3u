@@ -5634,14 +5634,6 @@
   {
     "lang": "English",
     "category": "Kids",
-    "extinf": "#EXTINF:-1 tvg-id=\"AnimaxAsia.sg@Taiwan\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Animax.png/960px-Animax.png\" group-title=\"Animation\",Animax Asia Taiwan",
-    "url": "http://125.227.210.55:3056/VideoInput/play.ts",
-    "name": "Animax Asia Taiwan",
-    "tvg_id": "AnimaxAsia.sg@Taiwan"
-  },
-  {
-    "lang": "English",
-    "category": "Kids",
     "extinf": "#EXTINF:-1 tvg-id=\"AnimexHIDIVE.us@SD\" tvg-logo=\"https://i.imgur.com/v0BlxCa.png\" group-title=\"Animation\",Anime x HIDIVE",
     "url": "https://jmp2.uk/plu-6793eaa4bc03978b9bc63db1.m3u8",
     "name": "Anime x HIDIVE",
@@ -7889,14 +7881,6 @@
   },
   {
     "lang": "English",
-    "category": "Entertainment",
-    "extinf": "#EXTINF:-1 tvg-id=\"CBSenespanol.us@SD\" tvg-logo=\"https://images.pluto.tv/channels/668c5cb4f01dbe0008dd4082/colorLogoPNG.png\" group-title=\"Entertainment\",CBS en espanol",
-    "url": "https://jmp2.uk/plu-668c5cb4f01dbe0008dd4082.m3u8",
-    "name": "CBS en espanol",
-    "tvg_id": "CBSenespanol.us@SD"
-  },
-  {
-    "lang": "English",
     "category": "News",
     "extinf": "#EXTINF:-1 tvg-id=\"CBSNews247.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/CBS_News_247_logo.svg/960px-CBS_News_247_logo.svg.png\" group-title=\"News\",CBS News 24/7 (720p)",
     "url": "https://jmp2.uk/plu-6350fdd266e9ea0007bedec5.m3u8",
@@ -8074,7 +8058,7 @@
   {
     "lang": "English",
     "category": "Music",
-    "extinf": "#EXTINF:-1 tvg-id=\"CelebTVUK.uk@HD\" tvg-logo=\"https://phil.rocks/wp-content/uploads/2026/12/Logo-transparent1.png\" group-title=\"Entertainment;Music\",Celeb TV UK (1080p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"CelebTVUK.uk@HD\" tvg-logo=\"https://phil.rocks/wp-content/uploads/2026/12/Celeb-TV-UK-IPTV.png\" group-title=\"Entertainment;Music\",Celeb TV UK (1080p)",
     "url": "https://tv.phil.rocks/live/stream.m3u8",
     "name": "Celeb TV UK (1080p)",
     "tvg_id": "CelebTVUK.uk@HD"
@@ -8374,14 +8358,6 @@
     "url": "https://jmp2.uk/plu-60fb2f47c133270007327375.m3u8",
     "name": "Cine aventura",
     "tvg_id": "Cineaventura.us@SD"
-  },
-  {
-    "lang": "English",
-    "category": "Entertainment",
-    "extinf": "#EXTINF:-1 tvg-id=\"Cineenespanol.us@SD\" tvg-logo=\"https://images.pluto.tv/channels/5cf96b1c4f1ca3f0629f4bf0/colorLogoPNG.png\" group-title=\"Entertainment\",Cine en espanol",
-    "url": "https://jmp2.uk/plu-5cf96b1c4f1ca3f0629f4bf0.m3u8",
-    "name": "Cine en espanol",
-    "tvg_id": "Cineenespanol.us@SD"
   },
   {
     "lang": "English",
@@ -9329,27 +9305,11 @@
   },
   {
     "lang": "English",
-    "category": "Entertainment",
-    "extinf": "#EXTINF:-1 tvg-id=\"CSIMiamienespanol.us@SD\" tvg-logo=\"https://images.pluto.tv/channels/632b5950b515b000079e6b81/colorLogoPNG_1731837336190.png\" group-title=\"Entertainment\",CSI: Miami en espanol",
-    "url": "https://jmp2.uk/plu-632b5950b515b000079e6b81.m3u8",
-    "name": "CSI: Miami en espanol",
-    "tvg_id": "CSIMiamienespanol.us@SD"
-  },
-  {
-    "lang": "English",
     "category": "Others",
     "extinf": "#EXTINF:-1 tvg-id=\"CSINY.us@SD\" tvg-logo=\"https://images.pluto.tv/channels/62f54c6439183b000769fb8f/colorLogoPNG_1731837277521.png\" group-title=\"Series\",CSI: NY",
     "url": "https://jmp2.uk/plu-62f54c6439183b000769fb8f.m3u8",
     "name": "CSI: NY",
     "tvg_id": "CSINY.us@SD"
-  },
-  {
-    "lang": "English",
-    "category": "Entertainment",
-    "extinf": "#EXTINF:-1 tvg-id=\"CSINYenespanol.us@SD\" tvg-logo=\"https://images.pluto.tv/channels/632b606e12a67b0007c9e371/colorLogoPNG_1731837281479.png\" group-title=\"Entertainment\",CSI: NY en espanol",
-    "url": "https://jmp2.uk/plu-632b606e12a67b0007c9e371.m3u8",
-    "name": "CSI: NY en espanol",
-    "tvg_id": "CSINYenespanol.us@SD"
   },
   {
     "lang": "English",
@@ -11862,14 +11822,6 @@
     "url": "https://tvsen7.aynascope.net/fx/index.m3u8",
     "name": "FX (United States) (720p)",
     "tvg_id": "FX.us@East"
-  },
-  {
-    "lang": "English",
-    "category": "Movies",
-    "extinf": "#EXTINF:-1 tvg-id=\"FXM.us@East\" tvg-logo=\"https://cdn1.edgedatg.com/aws/v2/fxnow/Config/video/9416865/8be9fa5d44c8ad685559379159e28ae9/284x160-Q75_8be9fa5d44c8ad685559379159e28ae9.png\" group-title=\"Movies\",FXM (1080p)",
-    "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODEiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M182Xzc1XzEzMzkiLCJ0cyI6MTc5NjkzMjYyODYzM30",
-    "name": "FXM (1080p)",
-    "tvg_id": "FXM.us@East"
   },
   {
     "lang": "English",
@@ -14545,14 +14497,6 @@
   },
   {
     "lang": "English",
-    "category": "Others",
-    "extinf": "#EXTINF:-1 tvg-id=\"LoveNatureenEspanol.us@SD\" tvg-logo=\"https://i.imgur.com/7uNdcWB.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37\" group-title=\"Undefined\",Love Nature en Espanol (1080p)",
-    "url": "https://bantel-cdn1.iptvperu.tv:1936/ZyphraCast/love-nature/chunks.m3u8",
-    "name": "like Geck0) Chrome/102.0.0.0 Safari/537.37\" group-title=\"Undefined\",Love Nature en Espanol (1080p)",
-    "tvg_id": "LoveNatureenEspanol.us@SD"
-  },
-  {
-    "lang": "English",
     "category": "Documentary",
     "extinf": "#EXTINF:-1 tvg-id=\"LovePets.ca@US\" tvg-logo=\"https://lovepetstv.com/wp-content/uploads/2022/12/LovePets_Logo_SecondaryColor.png\" group-title=\"Documentary\",Love Pets (1080p)",
     "url": "https://amg01576-blueskyeenterta-lovepetsemea-samsungse-ctamh.amagi.tv/playlist/amg01576-blueskyeenterta-lovepetsemea-samsungse/playlist.m3u8",
@@ -15038,14 +14982,6 @@
     "url": "https://stream-cdn-iad3.vaughnsoft.net/play/live_mega_extremo.flv",
     "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36\" group-title=\"Movies\",Mega Extreno HD (720p)",
     "tvg_id": "MegaExtrenoHD.us@HD"
-  },
-  {
-    "lang": "English",
-    "category": "Others",
-    "extinf": "#EXTINF:-1 tvg-id=\"MegaTV.us@WSBSTV\" tvg-logo=\"https://i.imgur.com/MiPdjSX.png\" group-title=\"General\",Mega TV (United States) WSBS-TV (1080p)",
-    "url": "https://mdstrm.com/live-stream-playlist/67ed74e8af482ba71d47fd7b.m3u8",
-    "name": "Mega TV (United States) WSBS-TV (1080p)",
-    "tvg_id": "MegaTV.us@WSBSTV"
   },
   {
     "lang": "English",
@@ -16934,14 +16870,6 @@
     "url": "http://103.165.207.108:8000/play/a00v/index.m3u8",
     "name": "Nickelodeon Asia Indonesia (720p)",
     "tvg_id": "NickelodeonAsia.sg@Indonesia"
-  },
-  {
-    "lang": "English",
-    "category": "Kids",
-    "extinf": "#EXTINF:-1 tvg-id=\"Nickelodeonenespanol.us@SD\" tvg-logo=\"https://images.pluto.tv/channels/5d8d08395f39465da6fb3ec4/colorLogoPNG.png\" group-title=\"Kids\",Nickelodeon en espanol",
-    "url": "https://jmp2.uk/plu-5d8d08395f39465da6fb3ec4.m3u8",
-    "name": "Nickelodeon en espanol",
-    "tvg_id": "Nickelodeonenespanol.us@SD"
   },
   {
     "lang": "English",
@@ -21050,14 +20978,6 @@
   {
     "lang": "English",
     "category": "Kids",
-    "extinf": "#EXTINF:-1 tvg-id=\"SouthParkEnFrancais.us@CA\" tvg-logo=\"https://images.pluto.tv/channels/62bdb919d36cbd0007e6ab8a/colorLogoPNG.png\" group-title=\"Animation;Comedy\",South Park En Francais",
-    "url": "https://jmp2.uk/plu-62bdb919d36cbd0007e6ab8a.m3u8",
-    "name": "South Park En Francais",
-    "tvg_id": "SouthParkEnFrancais.us@CA"
-  },
-  {
-    "lang": "English",
-    "category": "Kids",
     "extinf": "#EXTINF:-1 tvg-id=\"SouthParkRockinOut.se@SE\" tvg-logo=\"https://images.pluto.tv/channels/664f132c8ea5560008ce4d86/colorLogoPNG.png\" group-title=\"Animation;Comedy\",South Park Rockin' Out",
     "url": "https://jmp2.uk/plu-664f13aff9992200084a3532.m3u8",
     "name": "South Park Rockin' Out",
@@ -21446,14 +21366,6 @@
     "url": "http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8",
     "name": "Starz Comedy (1080p)",
     "tvg_id": "StarzComedy.us@East"
-  },
-  {
-    "lang": "English",
-    "category": "Others",
-    "extinf": "#EXTINF:-1 tvg-id=\"StarzEncoreSpanish.us@East\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Starz_Encore_Espa%C3%B1ol_Logo_2022.svg/960px-Starz_Encore_Espa%C3%B1ol_Logo_2022.svg.png\" group-title=\"Undefined\",Starz Encore Spanish (720p)",
-    "url": "http://168.228.44.241:9998/play/a0e1/index.m3u8",
-    "name": "Starz Encore Spanish (720p)",
-    "tvg_id": "StarzEncoreSpanish.us@East"
   },
   {
     "lang": "English",
@@ -22142,14 +22054,6 @@
     "url": "https://wer.hopslan.com/tele5X/index.m3u8",
     "name": "TELE 5 (576p)",
     "tvg_id": "TELE5.de@SD"
-  },
-  {
-    "lang": "English",
-    "category": "Others",
-    "extinf": "#EXTINF:-1 tvg-id=\"Tele7.es@SD\" tvg-logo=\"https://i.imgur.com/JcuV9ZE.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",Tele 7 (720p)",
-    "url": "https://ingest2-video.streaming-pro.com/tele7_ABR/stream/playlist.m3u8",
-    "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",Tele 7 (720p)",
-    "tvg_id": "Tele7.es@SD"
   },
   {
     "lang": "English",
@@ -23738,7 +23642,7 @@
   {
     "lang": "English",
     "category": "Others",
-    "extinf": "#EXTINF:-1 tvg-id=\"TVEInternacionalEurope.es@SD\" tvg-logo=\"https://i.ibb.co/RpKLCMvp/tve.png\" group-title=\"Undefined\",TVE Internacional Europe (576p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"TVEInternacionalEurope.es@SD\" tvg-logo=\"https://i.ibb.co/RpKLCMvp/tve.png\" group-title=\"General;Public\",TVE Internacional Europe (576p)",
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tve/live.livx/playlist.m3u8",
     "name": "TVE Internacional Europe (576p)",
     "tvg_id": "TVEInternacionalEurope.es@SD"
@@ -24137,14 +24041,6 @@
   },
   {
     "lang": "English",
-    "category": "Others",
-    "extinf": "#EXTINF:-1 tvg-id=\"UniMas.us@WXTVDT\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png\" group-title=\"Undefined\",UniMas WXTV-DT (1080p)",
-    "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/wxtv/wxtv.isml/hls/wxtv.m3u8",
-    "name": "UniMas WXTV-DT (1080p)",
-    "tvg_id": "UniMas.us@WXTVDT"
-  },
-  {
-    "lang": "English",
     "category": "Movies",
     "extinf": "#EXTINF:-1 tvg-id=\"UniversalCinema.us@SD\" tvg-logo=\"https://i.imgur.com/XxfET68.png\" group-title=\"Movies\",Universal Cinema (1080p)",
     "url": "http://45.167.1.138:8000/play/a06m",
@@ -24166,14 +24062,6 @@
     "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcrime/playlist.m3u8",
     "name": "like Gecko) Chrome/124.0.0.0 Safari/537.36\" group-title=\"Series\",Universal Crime (1080p)",
     "tvg_id": "UniversalCrime.us@East"
-  },
-  {
-    "lang": "English",
-    "category": "Others",
-    "extinf": "#EXTINF:-1 tvg-id=\"Univision.us@WGBODT\" tvg-logo=\"https://i.imgur.com/5RIEi99.png\" http-referrer=\"http://tv.univision.com/player/channel/univision-chicago\" group-title=\"Undefined\",Univision WGBO-DT (2160p)",
-    "url": "https://unidfp-nlds154.global.ssl.fastly.net/nlds/univisionnow/univision_chi2/as/live/univision_chi2_hd_pc.m3u8?t1=null",
-    "name": "Univision WGBO-DT (2160p)",
-    "tvg_id": "Univision.us@WGBODT"
   },
   {
     "lang": "English",
@@ -24658,7 +24546,7 @@
   {
     "lang": "English",
     "category": "Movies",
-    "extinf": "#EXTINF:-1 tvg-id=\"WarnerTVAsia.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Movies\",Warner TV Asia (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"WarnerTVAsia.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/c/c9/WarnerTV_2021.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Movies\",Warner TV Asia (720p)",
     "url": "https://cdn4.skygo.mn/live/disk1/Warner/HLSv3-FTA/Warner.m3u8",
     "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Movies\",Warner TV Asia (720p)",
     "tvg_id": "WarnerTVAsia.us@SD"
@@ -25310,14 +25198,6 @@
     "url": "https://amg01796-amg01796c19-rakuten-gb-7486.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugioh2en-rakutengb/playlist.m3u8",
     "name": "Yu-Gi-Oh! (1080p)",
     "tvg_id": "YuGiOh.us@SD"
-  },
-  {
-    "lang": "English",
-    "category": "Others",
-    "extinf": "#EXTINF:-1 tvg-id=\"YuGiOhenespanol.us@SD\" tvg-logo=\"https://i.imgur.com/VH8RiHg.png\" group-title=\"Undefined\",Yu-Gi-Oh! en espanol (1080p)",
-    "url": "https://amg01796-amg01796c18-rakuten-es-7491.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugiohees-rakutenes/playlist.m3u8",
-    "name": "Yu-Gi-Oh! en espanol (1080p)",
-    "tvg_id": "YuGiOhenespanol.us@SD"
   },
   {
     "lang": "English",
