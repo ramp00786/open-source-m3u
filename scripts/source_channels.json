@@ -6442,34 +6442,10 @@
   {
     "lang": "English",
     "category": "Sports",
-    "extinf": "#EXTINF:-1 tvg-id=\"beINSportsEnglish1.qa@SD\" tvg-logo=\"https://i.imgur.com/uqVwDrB.png\" group-title=\"Sports\",beIN Sports English 1 (576p)",
-    "url": "http://27.124.71.27/beIN_Sports_1/index.m3u8",
-    "name": "beIN Sports English 1 (576p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"beINSportsEnglish1.qa@SD\" tvg-logo=\"https://i.imgur.com/uqVwDrB.png\" group-title=\"Sports\",beIN Sports English 1 (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8",
+    "name": "beIN Sports English 1 (1080p)",
     "tvg_id": "beINSportsEnglish1.qa@SD"
-  },
-  {
-    "lang": "English",
-    "category": "Sports",
-    "extinf": "#EXTINF:-1 tvg-id=\"beINSportsEnglish2.qa@SD\" tvg-logo=\"https://i.imgur.com/dWNbCyx.png\" group-title=\"Sports\",beIN Sports English 2 (576p)",
-    "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8",
-    "name": "beIN Sports English 2 (576p)",
-    "tvg_id": "beINSportsEnglish2.qa@SD"
-  },
-  {
-    "lang": "English",
-    "category": "Sports",
-    "extinf": "#EXTINF:-1 tvg-id=\"beINSportsEnglish3.qa@SD\" tvg-logo=\"https://i.imgur.com/7bxQaJI.png\" group-title=\"Sports\",beIN Sports English 3 (576p)",
-    "url": "http://27.124.71.27/beIN_Sports_3/index.m3u8",
-    "name": "beIN Sports English 3 (576p)",
-    "tvg_id": "beINSportsEnglish3.qa@SD"
-  },
-  {
-    "lang": "English",
-    "category": "Sports",
-    "extinf": "#EXTINF:-1 tvg-id=\"beINSportsUSA.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg/500px-BeIN_Sports_logo_%28vertical_version%29.svg.png\" group-title=\"Sports\",beIN Sports USA (576p)",
-    "url": "https://tvsen6.aynaott.com/beinsports/index.m3u8",
-    "name": "beIN Sports USA (576p)",
-    "tvg_id": "beINSportsUSA.us@SD"
   },
   {
     "lang": "English",
@@ -7630,6 +7606,14 @@
     "url": "http://antm.dynu.net:14285/rtp/232.84.1.16:8070",
     "name": "Cartoon Network Asia Vietnam (720p)",
     "tvg_id": "CartoonNetworkAsia.sg@Vietnam"
+  },
+  {
+    "lang": "English",
+    "category": "Kids",
+    "extinf": "#EXTINF:-1 tvg-id=\"CartoonNetworkMENA.uk@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png\" group-title=\"Animation;Kids\",Cartoon Network MENA (720p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8",
+    "name": "Cartoon Network MENA (720p)",
+    "tvg_id": "CartoonNetworkMENA.uk@SD"
   },
   {
     "lang": "English",
@@ -14898,6 +14882,22 @@
   {
     "lang": "English",
     "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"MBCPlusPower.ae@SD\" tvg-logo=\"https://i.imgur.com/SWa6PX4.png\" group-title=\"Undefined\",MBC+ Power (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8",
+    "name": "MBC+ Power (1080p)",
+    "tvg_id": "MBCPlusPower.ae@SD"
+  },
+  {
+    "lang": "English",
+    "category": "Entertainment",
+    "extinf": "#EXTINF:-1 tvg-id=\"MBCPlusVariety.ae@SD\" tvg-logo=\"https://i.imgur.com/SfA0YaR.png\" group-title=\"Entertainment\",MBC+ Variety (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8",
+    "name": "MBC+ Variety (1080p)",
+    "tvg_id": "MBCPlusVariety.ae@SD"
+  },
+  {
+    "lang": "English",
+    "category": "Others",
     "extinf": "#EXTINF:-1 tvg-id=\"MBTV.us@SD\" tvg-logo=\"https://i.imgur.com/LyqFr9E.png\" group-title=\"Legislative\",MBTV (720p)",
     "url": "https://edge-f.swagit.com/live/miamibeachfl/live-1-a/playlist.m3u8",
     "name": "MBTV (720p)",
@@ -16810,6 +16810,14 @@
   {
     "lang": "English",
     "category": "Kids",
+    "extinf": "#EXTINF:-1 tvg-id=\"NickJrArabia.ae@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png\" group-title=\"Kids\",Nick Jr. Arabia (1080p)",
+    "url": "http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8",
+    "name": "Nick Jr. Arabia (1080p)",
+    "tvg_id": "NickJrArabia.ae@SD"
+  },
+  {
+    "lang": "English",
+    "category": "Kids",
     "extinf": "#EXTINF:-1 tvg-id=\"NickJrPlutoTV.us@US\" tvg-logo=\"https://images.pluto.tv/channels/62bdb75c3afd1200079146a6/colorLogoPNG.png\" group-title=\"Kids\",Nick Jr. Pluto TV (720p)",
     "url": "https://jmp2.uk/plu-5ca6748a37b88b269472dad9.m3u8",
     "name": "Nick Jr. Pluto TV (720p)",
@@ -16934,6 +16942,14 @@
     "url": "https://jmp2.uk/plu-654ca7f92c1d3300086b608c.m3u8",
     "name": "Nicktoons (United States) CA",
     "tvg_id": "Nicktoons.us@CA"
+  },
+  {
+    "lang": "English",
+    "category": "Kids",
+    "extinf": "#EXTINF:-1 tvg-id=\"NicktoonsArabia.ae@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png\" group-title=\"Kids\",Nicktoons Arabia (1080i)",
+    "url": "http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8",
+    "name": "Nicktoons Arabia (1080i)",
+    "tvg_id": "NicktoonsArabia.ae@SD"
   },
   {
     "lang": "English",
@@ -22065,14 +22081,6 @@
   },
   {
     "lang": "English",
-    "category": "Others",
-    "extinf": "#EXTINF:-1 tvg-id=\"Tele7Bizkaia.es@SD\" tvg-logo=\"https://i.imgur.com/JcuV9ZE.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",Tele 7 Bizkaia (720p)",
-    "url": "https://ingest2-video.streaming-pro.com/tele7_ABR/stream/playlist.m3u8",
-    "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",Tele 7 Bizkaia (720p)",
-    "tvg_id": "Tele7Bizkaia.es@SD"
-  },
-  {
-    "lang": "English",
     "category": "Entertainment",
     "extinf": "#EXTINF:-1 tvg-id=\"TeleBoston.us@SD\" tvg-logo=\"https://i.imgur.com/xeTtup8.png\" group-title=\"Entertainment\",Tele Boston (480p)",
     "url": "https://tv2.fastcast4u.com:3238/live/radiotelebostonlive.m3u8",
@@ -23390,14 +23398,6 @@
     "url": "https://cdn.freevisiontv.co.za/sttv/smil:tshwane.stream.smil/playlist.m3u8",
     "name": "Tshwane TV (576p)",
     "tvg_id": "TshwaneTV.za@SD"
-  },
-  {
-    "lang": "English",
-    "category": "Sports",
-    "extinf": "#EXTINF:-1 tvg-id=\"TSN4.ca@SD\" tvg-logo=\"https://i.imgur.com/qJyAWU8.png\" group-title=\"Sports\",TSN4 (720p)",
-    "url": "http://109.104.153.220/TSN-4/index.m3u8",
-    "name": "TSN4 (720p)",
-    "tvg_id": "TSN4.ca@SD"
   },
   {
     "lang": "English",
