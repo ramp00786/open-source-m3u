@@ -6218,6 +6218,14 @@
   {
     "lang": "English",
     "category": "Documentary",
+    "extinf": "#EXTINF:-1 tvg-id=\"BBCEarth.uk@MiddleEast\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg\" group-title=\"Documentary\",BBC Earth Middle East (720p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8",
+    "name": "BBC Earth Middle East (720p)",
+    "tvg_id": "BBCEarth.uk@MiddleEast"
+  },
+  {
+    "lang": "English",
+    "category": "Documentary",
     "extinf": "#EXTINF:-1 tvg-id=\"BBCEarth.uk@Turkiye\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Documentary\",BBC Earth Turkiye",
     "url": "https://nord.ayakkabiparti.lol/bbc/index.m3u8",
     "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Documentary\",BBC Earth Turkiye",
@@ -6446,6 +6454,14 @@
     "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8",
     "name": "beIN Sports English 1 (1080p)",
     "tvg_id": "beINSportsEnglish1.qa@SD"
+  },
+  {
+    "lang": "English",
+    "category": "Sports",
+    "extinf": "#EXTINF:-1 tvg-id=\"beINSportsEnglish2.qa@SD\" tvg-logo=\"https://i.imgur.com/dWNbCyx.png\" group-title=\"Sports\",beIN Sports English 2",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540",
+    "name": "beIN Sports English 2",
+    "tvg_id": "beINSportsEnglish2.qa@SD"
   },
   {
     "lang": "English",
@@ -7633,6 +7649,14 @@
   },
   {
     "lang": "English",
+    "category": "Kids",
+    "extinf": "#EXTINF:-1 tvg-id=\"CartoonitoMENA.uk@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png\" group-title=\"Animation;Kids\",Cartoonito MENA (720p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8",
+    "name": "Cartoonito MENA (720p)",
+    "tvg_id": "CartoonitoMENA.uk@SD"
+  },
+  {
+    "lang": "English",
     "category": "Devotional",
     "extinf": "#EXTINF:-1 tvg-id=\"CatholicFaithNetwork.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/0/07/Catholic_Faith_Network_2018.png\" group-title=\"Religious\",Catholic Faith Network (720p)",
     "url": "https://uni8rtmp.tulix.tv/cfntv/cfntv/playlist.m3u8",
@@ -8374,6 +8398,14 @@
     "url": "http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8",
     "name": "Cinemax (United States) West (720p)",
     "tvg_id": "Cinemax.us@West"
+  },
+  {
+    "lang": "English",
+    "category": "Movies",
+    "extinf": "#EXTINF:-1 tvg-id=\"CinemaxAsia.sg@HD\" tvg-logo=\"https://i.imgur.com/c8crJfA.png\" group-title=\"Movies\",Cinemax Asia HD (1080p)",
+    "url": "https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/107/107.mpd",
+    "name": "Cinemax Asia HD (1080p)",
+    "tvg_id": "CinemaxAsia.sg@HD"
   },
   {
     "lang": "English",
@@ -9954,14 +9986,6 @@
   {
     "lang": "English",
     "category": "Kids",
-    "extinf": "#EXTINF:-1 tvg-id=\"DisneyChannel.us@East\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/960px-2024_Disney_Channel_text_logo.svg.png\" group-title=\"Kids\",Disney Channel (United States) (720p)",
-    "url": "http://4.30.180.36:8420/disneychannel/index.m3u8?token=test",
-    "name": "Disney Channel (United States) (720p)",
-    "tvg_id": "DisneyChannel.us@East"
-  },
-  {
-    "lang": "English",
-    "category": "Kids",
     "extinf": "#EXTINF:-1 tvg-id=\"DisneyChannelEMEA.uk@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg\" group-title=\"Kids\",Disney Channel EMEA (576p)",
     "url": "http://5.57.74.130/Disney/index.m3u8",
     "name": "Disney Channel EMEA (576p)",
@@ -9986,9 +10010,9 @@
   {
     "lang": "English",
     "category": "Kids",
-    "extinf": "#EXTINF:-1 tvg-id=\"DisneyXD.us@East\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png\" group-title=\"Kids\",Disney XD (United States) (1080p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"DisneyXD.us@East\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png\" group-title=\"Kids\",Disney XD (United States) (720p)",
     "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9",
-    "name": "Disney XD (United States) (1080p)",
+    "name": "Disney XD (United States) (720p)",
     "tvg_id": "DisneyXD.us@East"
   },
   {
@@ -11337,6 +11361,14 @@
   },
   {
     "lang": "English",
+    "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"FoodNetworkEMEA.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png\" group-title=\"Cooking\",Food Network EMEA (720p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8",
+    "name": "Food Network EMEA (720p)",
+    "tvg_id": "FoodNetworkEMEA.us@SD"
+  },
+  {
+    "lang": "English",
     "category": "Entertainment",
     "extinf": "#EXTINF:-1 tvg-id=\"Forlaekkertillove.se@DK\" tvg-logo=\"https://images.pluto.tv/channels/6272511cb389bb0007b30b09/colorLogoPNG.png\" group-title=\"Entertainment\",For laekker til love",
     "url": "https://jmp2.uk/plu-6272511cb389bb0007b30b09.m3u8",
@@ -11710,6 +11742,14 @@
     "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTUzODk4NjYzODB9",
     "name": "Freeform (720p)",
     "tvg_id": "Freeform.us@East"
+  },
+  {
+    "lang": "English",
+    "category": "Movies",
+    "extinf": "#EXTINF:-1 tvg-id=\"FreeTVMovies10Stars.il@SD\" tvg-logo=\"https://antifriz.tv/storage/images/channel_logos/eea82b9c9355872e3b5d457aee38184c.png\" group-title=\"Movies\",FreeTV Movies 10 Stars",
+    "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8",
+    "name": "FreeTV Movies 10 Stars",
+    "tvg_id": "FreeTVMovies10Stars.il@SD"
   },
   {
     "lang": "English",
@@ -12530,6 +12570,14 @@
   {
     "lang": "English",
     "category": "Movies",
+    "extinf": "#EXTINF:-1 tvg-id=\"HBOAsia.sg@HD\" tvg-logo=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png\" group-title=\"Movies\",HBO Asia HD (1080p)",
+    "url": "https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/103/103.mpd",
+    "name": "HBO Asia HD (1080p)",
+    "tvg_id": "HBOAsia.sg@HD"
+  },
+  {
+    "lang": "English",
+    "category": "Movies",
     "extinf": "#EXTINF:-1 tvg-id=\"HBOAsia.sg@SD\" tvg-logo=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png\" group-title=\"Movies\",HBO Asia SD (576p)",
     "url": "http://103.148.210.190:8000/play/a0s8/index.m3u8",
     "name": "HBO Asia SD (576p)",
@@ -12674,6 +12722,14 @@
   {
     "lang": "English",
     "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"HGTVArabia.us@SD\" tvg-logo=\"https://i.imgur.com/xJ0f09L.png\" group-title=\"Lifestyle\",HGTV Arabia (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_hg_hd/index.m3u8",
+    "name": "HGTV Arabia (1080p)",
+    "tvg_id": "HGTVArabia.us@SD"
+  },
+  {
+    "lang": "English",
+    "category": "Others",
     "extinf": "#EXTINF:-1 tvg-id=\"HGTVAsia.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png\" group-title=\"Lifestyle\",HGTV Asia (1080p)",
     "url": "https://freem3u.xyz/api/live/play.m3u8?vid=99",
     "name": "HGTV Asia (1080p)",
@@ -12770,9 +12826,9 @@
   {
     "lang": "English",
     "category": "News",
-    "extinf": "#EXTINF:-1 tvg-id=\"HLN.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/HLN_%28TV_network%29_2017_logo.svg/960px-HLN_%28TV_network%29_2017_logo.svg.png\" group-title=\"News\",HLN (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"HLN.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/HLN_%28TV_network%29_2017_logo.svg/960px-HLN_%28TV_network%29_2017_logo.svg.png\" group-title=\"News\",HLN (1080p)",
     "url": "http://23.237.104.106:8080/USA_HLN/index.m3u8",
-    "name": "HLN (720p)",
+    "name": "HLN (1080p)",
     "tvg_id": "HLN.us@SD"
   },
   {
@@ -13050,6 +13106,14 @@
   {
     "lang": "English",
     "category": "Music",
+    "extinf": "#EXTINF:-1 tvg-id=\"HypeRadioTV.cw@SD\" tvg-logo=\"https://i.imgur.com/yYAW34T.png\" group-title=\"Music\",Hype Radio TV (1080p)",
+    "url": "https://stream.hyperadio.nl/tv/master.m3u8",
+    "name": "Hype Radio TV (1080p)",
+    "tvg_id": "HypeRadioTV.cw@SD"
+  },
+  {
+    "lang": "English",
+    "category": "Music",
     "extinf": "#EXTINF:-1 tvg-id=\"HypeVisualRadio.nl@SD\" tvg-logo=\"https://cdn.onlineradiobox.com/img/fblogo/1/97371.v21.png\" group-title=\"Music\",Hype Visual Radio (1080p)",
     "url": "https://streammix.alsolnet.com/hyperadio/live/playlist.m3u8",
     "name": "Hype Visual Radio (1080p)",
@@ -13302,6 +13366,14 @@
     "url": "http://88.212.7.14/live/id_hun/index.m3u8",
     "name": "Investigation Discovery (Hungary)",
     "tvg_id": "InvestigationDiscovery.hu@SD"
+  },
+  {
+    "lang": "English",
+    "category": "Documentary",
+    "extinf": "#EXTINF:-1 tvg-id=\"InvestigationDiscoveryEurope.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png\" group-title=\"Documentary\",Investigation Discovery Europe (720p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8",
+    "name": "Investigation Discovery Europe (720p)",
+    "tvg_id": "InvestigationDiscoveryEurope.us@SD"
   },
   {
     "lang": "English",
@@ -16169,6 +16241,22 @@
   },
   {
     "lang": "English",
+    "category": "Documentary",
+    "extinf": "#EXTINF:-1 tvg-id=\"NationalGeographicMiddleEast.uk@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png\" group-title=\"Documentary\",National Geographic Middle East (540p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8",
+    "name": "National Geographic Middle East (540p)",
+    "tvg_id": "NationalGeographicMiddleEast.uk@SD"
+  },
+  {
+    "lang": "English",
+    "category": "Documentary",
+    "extinf": "#EXTINF:-1 tvg-id=\"NationalGeographicWildMiddleEast.uk@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png\" group-title=\"Documentary\",National Geographic Wild Middle East (720p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8",
+    "name": "National Geographic Wild Middle East (720p)",
+    "tvg_id": "NationalGeographicWildMiddleEast.uk@SD"
+  },
+  {
+    "lang": "English",
     "category": "Others",
     "extinf": "#EXTINF:-1 tvg-id=\"NaturalTV.tr@SD\" tvg-logo=\"https://i.imgur.com/rfcJ674.png\" group-title=\"Culture\",Natural TV (720p) [Not 24/7]",
     "url": "http://broadcasttr.com:1935/naturaltv/bant1/playlist.m3u8",
@@ -16738,9 +16826,9 @@
   {
     "lang": "English",
     "category": "Sports",
-    "extinf": "#EXTINF:-1 tvg-id=\"NHLAntenaPlay.ro@SD\" tvg-logo=\"https://assets.antenaplay.ro/2024/10/25/SN0nevshXwKDcZ2Tw1jm.png\" group-title=\"Sports\",NHL AntenaPlay (576i) [Not 24/7]",
-    "url": "https://stream1.antenaplay.ro/promo/nhl-12-1312/chunklist.m3u8",
-    "name": "NHL AntenaPlay (576i) [Not 24/7]",
+    "extinf": "#EXTINF:-1 tvg-id=\"NHLAntenaPlay.ro@SD\" tvg-logo=\"https://assets.antenaplay.ro/2024/10/25/SN0nevshXwKDcZ2Tw1jm.png\" group-title=\"Sports\",NHL AntenaPlay (576p) [Not 24/7]",
+    "url": "https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8",
+    "name": "NHL AntenaPlay (576p) [Not 24/7]",
     "tvg_id": "NHLAntenaPlay.ro@SD"
   },
   {
@@ -19705,6 +19793,14 @@
   },
   {
     "lang": "English",
+    "category": "Sports",
+    "extinf": "#EXTINF:-1 tvg-id=\"RealMadridTVEnglish.es@HD\" tvg-logo=\"https://i.imgur.com/5pMo7dL.png\" group-title=\"Sports\",Real Madrid TV English HD (1080p)",
+    "url": "https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8",
+    "name": "Real Madrid TV English HD (1080p)",
+    "tvg_id": "RealMadridTVEnglish.es@HD"
+  },
+  {
+    "lang": "English",
     "category": "Others",
     "extinf": "#EXTINF:-1 tvg-id=\"RealWild.uk@SD\" tvg-logo=\"https://i.imgur.com/T9HHmAO.png\" group-title=\"Undefined\",Real Wild (1080p)",
     "url": "https://lds-realwild-samsungau.amagi.tv/playlist.m3u8",
@@ -20914,9 +21010,9 @@
   {
     "lang": "English",
     "category": "Kids",
-    "extinf": "#EXTINF:-1 tvg-id=\"SmurfTV.us@SD\" tvg-logo=\"https://img.static-ottera.com/prod/tg/linear_channel/thumbnails/widescreen/EJIyYyBMkbW5UntSCAkGp-uLla7Z8KWHvDjyEqoOf3k.jpg\" group-title=\"Kids\",Smurf TV (480p)",
-    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=4065",
-    "name": "Smurf TV (480p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"SmurfTV.us@SD\" tvg-logo=\"https://img.static-ottera.com/prod/tg/linear_channel/thumbnails/widescreen/EJIyYyBMkbW5UntSCAkGp-uLla7Z8KWHvDjyEqoOf3k.jpg\" group-title=\"Kids\",Smurf TV (1080p)",
+    "url": "https://ta-sg1.vidinfra.com/ta-sg1/97bf70b4-9756-4e85-9012-11a984082df0/master.m3u8",
+    "name": "Smurf TV (1080p)",
     "tvg_id": "SmurfTV.us@SD"
   },
   {
@@ -22978,6 +23074,14 @@
   {
     "lang": "English",
     "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"TLCArabia.us@SD\" tvg-logo=\"https://i.imgur.com/qcbUHtX.png\" group-title=\"Lifestyle\",TLC Arabia (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/tlc/index.m3u8",
+    "name": "TLC Arabia (1080p)",
+    "tvg_id": "TLCArabia.us@SD"
+  },
+  {
+    "lang": "English",
+    "category": "Others",
     "extinf": "#EXTINF:-1 tvg-id=\"TLN.ca@KQSL\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/TLN_2015.png/500px-TLN_2015.png\" group-title=\"Undefined\",TLN KQSL (720p)",
     "url": "https://uni01rtmp.tulix.tv/kqsltv/kqsltv/playlist.m3u8",
     "name": "TLN KQSL (720p)",
@@ -23294,6 +23398,14 @@
     "url": "http://92.114.85.87:8011/play/a00d/index.m3u8",
     "name": "Travel Channel (Poland) (576i)",
     "tvg_id": "TravelChannel.pl@SD"
+  },
+  {
+    "lang": "English",
+    "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"TravelChannelEMEA.uk@SD\" tvg-logo=\"\" group-title=\"Travel\",Travel Channel EMEA (720p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8",
+    "name": "Travel Channel EMEA (720p)",
+    "tvg_id": "TravelChannelEMEA.uk@SD"
   },
   {
     "lang": "English",
