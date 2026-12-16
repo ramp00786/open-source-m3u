@@ -5633,6 +5633,14 @@
   },
   {
     "lang": "English",
+    "category": "Documentary",
+    "extinf": "#EXTINF:-1 tvg-id=\"AnimalPlanetEurope.uk@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png\" group-title=\"Documentary\",Animal Planet Europe (540p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8",
+    "name": "Animal Planet Europe (540p)",
+    "tvg_id": "AnimalPlanetEurope.uk@SD"
+  },
+  {
+    "lang": "English",
     "category": "Kids",
     "extinf": "#EXTINF:-1 tvg-id=\"AnimexHIDIVE.us@SD\" tvg-logo=\"https://i.imgur.com/v0BlxCa.png\" group-title=\"Animation\",Anime x HIDIVE",
     "url": "https://jmp2.uk/plu-6793eaa4bc03978b9bc63db1.m3u8",
@@ -6110,6 +6118,14 @@
     "url": "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8",
     "name": "BabyFirst (720p)",
     "tvg_id": "BabyFirst.us@US"
+  },
+  {
+    "lang": "English",
+    "category": "Kids",
+    "extinf": "#EXTINF:-1 tvg-id=\"BabyTV.uk@MENA\" tvg-logo=\"https://i.imgur.com/4BDJ5FT.png\" group-title=\"Kids\",BabyTV MENA (720p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8",
+    "name": "BabyTV MENA (720p)",
+    "tvg_id": "BabyTV.uk@MENA"
   },
   {
     "lang": "English",
@@ -10186,6 +10202,14 @@
   {
     "lang": "English",
     "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"DMAX.uk@UK\" tvg-logo=\"https://i.imgur.com/CDsoyjN.png\" group-title=\"Lifestyle\",DMAX (United Kingdom) (576p)",
+    "url": "http://85.237.89.70:9590/uk-s/Dmax/index.m3u8",
+    "name": "DMAX (United Kingdom) (576p)",
+    "tvg_id": "DMAX.uk@UK"
+  },
+  {
+    "lang": "English",
+    "category": "Others",
     "extinf": "#EXTINF:-1 tvg-id=\"DocMartin.us@CA\" tvg-logo=\"https://images.pluto.tv/channels/62e922f6675f71000736db3b/colorLogoPNG.png\" group-title=\"Series\",Doc Martin",
     "url": "https://jmp2.uk/plu-62e922f6675f71000736db3b.m3u8",
     "name": "Doc Martin",
@@ -11754,7 +11778,7 @@
   {
     "lang": "English",
     "category": "Movies",
-    "extinf": "#EXTINF:-1 tvg-id=\"FreeTVMoviesFeelGood.il@SD\" tvg-logo=\"https://cms.freetv.tv/uploads/feelgood1_ee5753ba4b.png\" group-title=\"Movies\",FreeTV Movies Feel Good",
+    "extinf": "#EXTINF:-1 tvg-id=\"FreeTVMoviesFeelGood.il@SD\" tvg-logo=\"https://antifriz.tv/storage/images/channel_logos/a120d1faf7d9b1335944a248a25844bf.png\" group-title=\"Movies\",FreeTV Movies Feel Good",
     "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8",
     "name": "FreeTV Movies Feel Good",
     "tvg_id": "FreeTVMoviesFeelGood.il@SD"
@@ -17545,11 +17569,51 @@
   },
   {
     "lang": "English",
+    "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"OSNFamily.ae@SD\" tvg-logo=\"https://i.imgur.com/UHKrdBL.png\" group-title=\"Family\",OSN Family (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8",
+    "name": "OSN Family (1080p)",
+    "tvg_id": "OSNFamily.ae@SD"
+  },
+  {
+    "lang": "English",
+    "category": "Documentary",
+    "extinf": "#EXTINF:-1 tvg-id=\"OSNMezze.ae@SD\" tvg-logo=\"https://i.imgur.com/BGypWYj.png\" group-title=\"Documentary\",OSN Mezze (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8",
+    "name": "OSN Mezze (1080p)",
+    "tvg_id": "OSNMezze.ae@SD"
+  },
+  {
+    "lang": "English",
     "category": "Movies",
     "extinf": "#EXTINF:-1 tvg-id=\"OSNMoviesAction.ae@SD\" tvg-logo=\"https://i.imgur.com/uOzyKup.png\" group-title=\"Movies\",OSN Movies Action (1080p)",
     "url": "http://116.90.120.151:8000/play/a0ax/index.m3u8",
     "name": "OSN Movies Action (1080p)",
     "tvg_id": "OSNMoviesAction.ae@SD"
+  },
+  {
+    "lang": "English",
+    "category": "Movies",
+    "extinf": "#EXTINF:-1 tvg-id=\"OSNMoviesHollywood.ae@SD\" tvg-logo=\"https://i.imgur.com/ygywH3O.png\" group-title=\"Movies\",OSN Movies Hollywood (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8",
+    "name": "OSN Movies Hollywood (1080p)",
+    "tvg_id": "OSNMoviesHollywood.ae@SD"
+  },
+  {
+    "lang": "English",
+    "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"OSNSeriesPrime.ae@SD\" tvg-logo=\"https://i.imgur.com/5UO3QHi.png\" group-title=\"Series\",OSN Series Prime (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8",
+    "name": "OSN Series Prime (1080p)",
+    "tvg_id": "OSNSeriesPrime.ae@SD"
+  },
+  {
+    "lang": "English",
+    "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"OSNShowcase.ae@SD\" tvg-logo=\"https://i.imgur.com/o43yDem.png\" group-title=\"General\",OSN Showcase (720p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8",
+    "name": "OSN Showcase (720p)",
+    "tvg_id": "OSNShowcase.ae@SD"
   },
   {
     "lang": "English",
@@ -21337,6 +21401,14 @@
   },
   {
     "lang": "English",
+    "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"SSBCTV.ss@SD\" tvg-logo=\"https://i.imgur.com/QpWjbMq.png\" group-title=\"General\",SSBC TV (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/sd/xx/ssbc/index.m3u8",
+    "name": "SSBC TV (1080p)",
+    "tvg_id": "SSBCTV.ss@SD"
+  },
+  {
+    "lang": "English",
     "category": "Education",
     "extinf": "#EXTINF:-1 tvg-id=\"StLuciePublicSchools.us@SD\" tvg-logo=\"https://i.imgur.com/wnB0fWG.png\" group-title=\"Education\",St Lucie Public Schools",
     "url": "https://reflect-stlucie-ps-fl.cablecast.tv/live-1/live/stream-1/WIFI-1896k-720p.m3u8",
@@ -22129,6 +22201,14 @@
   },
   {
     "lang": "English",
+    "category": "Movies",
+    "extinf": "#EXTINF:-1 tvg-id=\"TCMMiddleEast.us@SD\" tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest?cb=20191224233600\" group-title=\"Movies\",TCM Middle East (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8",
+    "name": "TCM Middle East (1080p)",
+    "tvg_id": "TCMMiddleEast.us@SD"
+  },
+  {
+    "lang": "English",
     "category": "Others",
     "extinf": "#EXTINF:-1 tvg-id=\"TCT.us@SD\" tvg-logo=\"https://i.imgur.com/J5iRMgi.png\" group-title=\"Undefined\",TCT (1080p)",
     "url": "https://cdn.jwplayer.com/live/broadcast/frRD2nUK.m3u8",
@@ -22550,6 +22630,14 @@
     "url": "https://amg00441-amg00441c1-rakuten-us-6050.playouts.now.amagi.tv/playlist.m3u8",
     "name": "The Design Network (1080p)",
     "tvg_id": "TheDesignNetwork.us@SD"
+  },
+  {
+    "lang": "English",
+    "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"TheFilipinoChannelMiddleEast.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png\" group-title=\"Undefined\",The Filipino Channel Middle East (720p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8",
+    "name": "The Filipino Channel Middle East (720p)",
+    "tvg_id": "TheFilipinoChannelMiddleEast.us@SD"
   },
   {
     "lang": "English",
