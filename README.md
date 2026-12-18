@@ -34,6 +34,9 @@ the latest versions on every run: iptv-org's per-language playlists
 Indian), iptv-org's India and Pakistan country feeds, and Free-TV's India,
 UK and USA playlists, de-duplicated by URL. Streams marked geo-blocked
 outside India are skipped since they wouldn't play for Indian viewers.
+Older India/Tamil list snapshots kept by the
+[Vistaar](https://github.com/fortysev-en/vistaar) project are also read,
+since they still carry streams iptv-org has dropped.
 YouTube `/live` links are skipped (most IPTV players can't play them).
 Streams that need a specific user-agent or referrer are checked with those
 headers, and the playlist keeps their `#EXTVLCOPT` lines so players send

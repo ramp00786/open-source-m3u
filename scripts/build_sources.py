@@ -42,7 +42,13 @@ LANG_FILES = [
 LANG_CODES = {code: name for name, code in LANG_FILES}
 # YouTube /live pages are not direct streams; most IPTV players can't play them.
 SKIP_URL = re.compile(r"(youtube\.com|youtu\.be)/", re.I)
-COUNTRY_FEEDS = ["in", "pk"]
+COUNTRY_FEEDS = [f"{RAW}/iptv-org/iptv/master/streams/{cc}.m3u" for cc in ("in", "pk")]
+# Older snapshots of iptv-org's India lists kept by the Vistaar project; they still
+# carry streams iptv-org has since dropped. The link checker decides what survives.
+EXTRA_FEEDS = [
+    f"{RAW}/fortysev-en/vistaar/main/web/test/in.m3u",
+    f"{RAW}/fortysev-en/vistaar/main/web/test/tam.m3u",
+]
 FREE_TV = [("india", None), ("uk", "English"), ("usa", "English")]
 
 SONY_SPORTS = re.compile(r"\bsony\s*(sports|ten|six)\b", re.I)
@@ -178,8 +184,14 @@ def main() -> int:
             if keep(name, tvg_id, group):
                 add(lang, category_of(group), extinf, url, name, tvg_id, opts)
 
-    for cc in COUNTRY_FEEDS:
-        text = fetch(f"{RAW}/iptv-org/iptv/master/streams/{cc}.m3u")
+    for feed in COUNTRY_FEEDS + EXTRA_FEEDS:
+        try:
+            text = fetch(feed)
+        except requests.RequestException as e:
+            if feed in COUNTRY_FEEDS:
+                raise
+            print(f"Skipping {feed}: {e}")
+            continue
         for extinf, opts, url in parse_m3u(text):
             name, tvg_id = title(extinf), attr(extinf, "tvg-id")
             base = tvg_id.split("@")[0]
