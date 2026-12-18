@@ -43,6 +43,15 @@ LANG_BY_NAME = {
     "Marathi": "mr",
     "Punjabi": "pa",
     "Urdu": "ur",
+    "Bhojpuri": "bh",
+    "Gujarati": "gu",
+    "Bengali": "bn",
+    "Tamil": "ta",
+    "Telugu": "te",
+    "Malayalam": "ml",
+    "Kannada": "kn",
+    "Odia": "or",
+    "Assamese": "as",
 }
 
 

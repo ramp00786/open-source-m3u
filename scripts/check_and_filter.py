@@ -6,7 +6,7 @@ successfully at check time, grouped as "<Language> <Category>".
 
 Source channel data comes from the iptv-org/database and iptv-org/iptv
 open-source projects (https://github.com/iptv-org/iptv), filtered down to
-Hindi, English, Marathi, Punjabi and Urdu channels.
+Hindi, English, Marathi, Punjabi, Urdu and other Indian-language channels.
 
 Run this from a machine/CI runner with normal internet access:
     pip install requests
@@ -27,7 +27,23 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCE_PATH = os.path.join(ROOT, "scripts", "source_channels.json")
 OUTPUT_PATH = os.path.join(ROOT, "final_m3u.m3u")
 
-LANG_ORDER = ["Hindi", "English", "Marathi", "Punjabi", "Urdu", "Public Domain"]
+LANG_ORDER = [
+    "Hindi",
+    "English",
+    "Marathi",
+    "Punjabi",
+    "Urdu",
+    "Bhojpuri",
+    "Gujarati",
+    "Bengali",
+    "Tamil",
+    "Telugu",
+    "Malayalam",
+    "Kannada",
+    "Odia",
+    "Assamese",
+    "Public Domain",
+]
 CATEGORY_ORDER = [
     "Movies",
     "News",
@@ -52,11 +68,26 @@ HEADERS = {
 }
 
 
-def is_working(url: str, timeout: int = TIMEOUT):
+def stream_headers(entry):
+    """Some streams only play with the user-agent/referrer given in the playlist."""
+    h = dict(HEADERS)
+    extinf = entry.get("extinf", "")
+    for attr, key in (("http-user-agent", "User-Agent"), ("http-referrer", "Referer")):
+        m = re.search(rf'{attr}="([^"]*)"', extinf)
+        if m and m.group(1):
+            h[key] = m.group(1)
+    for opt in entry.get("opts", []):
+        name, _, value = opt.partition(":")[2].partition("=")
+        if value and name in ("http-user-agent", "http-referrer"):
+            h["User-Agent" if name == "http-user-agent" else "Referer"] = value
+    return h
+
+
+def is_working(url: str, timeout: int = TIMEOUT, headers=None):
     try:
         r = requests.get(
             url,
-            headers=HEADERS,
+            headers=headers or HEADERS,
             timeout=timeout,
             stream=True,
             allow_redirects=True,
@@ -87,6 +118,7 @@ def main() -> int:
         entries = json.load(f)
 
     urls = sorted({e["url"] for e in entries})
+    url_headers = {e["url"]: stream_headers(e) for e in entries}
     print(f"Checking {len(urls)} unique stream URLs...")
 
     # Small IPTV servers drop connections when dozens of checks hit them at once.
@@ -94,7 +126,7 @@ def main() -> int:
 
     def check(url, timeout):
         with host_locks[urlparse(url).netloc]:
-            return is_working(url, timeout)
+            return is_working(url, timeout, url_headers.get(url))
 
     def run(batch, timeout, workers):
         out = {}
@@ -159,6 +191,7 @@ def main() -> int:
         else:
             extinf = extinf.replace("#EXTINF:-1", f'#EXTINF:-1 group-title="{group}"', 1)
         lines.append(extinf)
+        lines.extend(e.get("opts", []))
         lines.append(e["url"])
 
     with open(OUTPUT_PATH, "w", encoding="utf-8") as f:

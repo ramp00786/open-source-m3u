@@ -28,8 +28,20 @@ LANG_FILES = [
     ("Punjabi", "pan"),
     ("Urdu", "urd"),
     ("English", "eng"),
+    ("Tamil", "tam"),
+    ("Telugu", "tel"),
+    ("Malayalam", "mal"),
+    ("Kannada", "kan"),
+    ("Bengali", "ben"),
+    ("Gujarati", "guj"),
+    ("Odia", "ori"),
+    ("Odia", "ory"),
+    ("Assamese", "asm"),
+    ("Bhojpuri", "bho"),
 ]
 LANG_CODES = {code: name for name, code in LANG_FILES}
+# YouTube /live pages are not direct streams; most IPTV players can't play them.
+SKIP_URL = re.compile(r"(youtube\.com|youtu\.be)/", re.I)
 COUNTRY_FEEDS = ["in", "pk"]
 FREE_TV = [("india", None), ("uk", "English"), ("usa", "English")]
 
@@ -63,14 +75,17 @@ def fetch(url):
 
 
 def parse_m3u(text):
-    entries, extinf = [], None
+    """Return (extinf, opts, url); opts are #EXTVLCOPT lines (user-agent/referrer)."""
+    entries, extinf, opts = [], None, []
     for line in text.splitlines():
         line = line.strip()
         if line.startswith("#EXTINF"):
-            extinf = line
+            extinf, opts = line, []
+        elif line.startswith("#EXTVLCOPT") and extinf:
+            opts.append(line)
         elif line and not line.startswith("#") and extinf:
-            entries.append((extinf, line))
-            extinf = None
+            entries.append((extinf, opts, line))
+            extinf, opts = None, []
     return entries
 
 
@@ -80,7 +95,9 @@ def attr(extinf, name):
 
 
 def title(extinf):
-    return extinf.split(",", 1)[1].strip() if "," in extinf else ""
+    # Attribute values (e.g. http-user-agent) can contain commas; the name follows the last quote.
+    tail = extinf[extinf.rfind('"') + 1 :] if '"' in extinf else extinf
+    return tail.split(",", 1)[1].strip() if "," in tail else ""
 
 
 def category_of(*texts):
@@ -136,8 +153,8 @@ def main() -> int:
     cats, langs, by_name = load_database()
     out, seen = [], set()
 
-    def add(lang, category, extinf, url, name, tvg_id):
-        if url in seen:
+    def add(lang, category, extinf, url, name, tvg_id, opts=()):
+        if url in seen or SKIP_URL.search(url):
             return
         if SONY_SPORTS.search(name):
             lang, category = "Hindi", "Sports"
@@ -150,29 +167,30 @@ def main() -> int:
                 "url": url,
                 "name": name,
                 "tvg_id": tvg_id,
+                "opts": list(opts),
             }
         )
 
     for lang, code in LANG_FILES:
         text = fetch(f"{RAW}/iptv-org/iptv/gh-pages/languages/{code}.m3u")
-        for extinf, url in parse_m3u(text):
+        for extinf, opts, url in parse_m3u(text):
             name, tvg_id, group = title(extinf), attr(extinf, "tvg-id"), attr(extinf, "group-title")
             if keep(name, tvg_id, group):
-                add(lang, category_of(group), extinf, url, name, tvg_id)
+                add(lang, category_of(group), extinf, url, name, tvg_id, opts)
 
     for cc in COUNTRY_FEEDS:
         text = fetch(f"{RAW}/iptv-org/iptv/master/streams/{cc}.m3u")
-        for extinf, url in parse_m3u(text):
+        for extinf, opts, url in parse_m3u(text):
             name, tvg_id = title(extinf), attr(extinf, "tvg-id")
             base = tvg_id.split("@")[0]
             lang = lang_of(base, langs)
             if not lang or not keep(name, tvg_id, cats.get(base, "")):
                 continue
-            add(lang, category_of(cats.get(base, ""), name), extinf, url, name, tvg_id)
+            add(lang, category_of(cats.get(base, ""), name), extinf, url, name, tvg_id, opts)
 
     for country, default_lang in FREE_TV:
         text = fetch(f"{RAW}/Free-TV/IPTV/master/playlists/playlist_{country}.m3u8")
-        for extinf, url in parse_m3u(text):
+        for extinf, opts, url in parse_m3u(text):
             name = title(extinf)
             channel_id = by_name.get(norm(name), "")
             lang = lang_of(channel_id, langs) or default_lang
@@ -180,7 +198,7 @@ def main() -> int:
                 continue
             tvg_id = channel_id
             clean = re.sub(r'tvg-id="[^"]*"', f'tvg-id="{tvg_id}"', extinf)
-            add(lang, category_of(cats.get(channel_id, ""), name), clean, url, name, tvg_id)
+            add(lang, category_of(cats.get(channel_id, ""), name), clean, url, name, tvg_id, opts)
 
     with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
         json.dump(out, f, indent=2, ensure_ascii=False)

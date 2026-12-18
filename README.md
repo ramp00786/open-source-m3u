@@ -1,11 +1,12 @@
-# Open Source M3U — Hindi / English / Marathi / Punjabi / Urdu
+# Open Source M3U — Hindi / English / Marathi / Punjabi / Urdu + Indian languages
 
 `final_m3u.m3u` is a single IPTV playlist that merges publicly available,
 open-source live-TV streams for **Hindi, English, Marathi, Punjabi and
-Urdu**, grouped into per-language categories so it's easy to browse in any
+Urdu**, plus Bhojpuri, Gujarati, Bengali, Tamil, Telugu, Malayalam,
+Kannada, Odia and Assamese, grouped into per-language categories so it's easy to browse in any
 IPTV player (VLC, TiviMate, IPTV Smarters, etc.):
 
-Each of Hindi, English, Marathi, Punjabi and Urdu is split into:
+Each language is split into:
 
 ```
 Movies · News · Entertainment · Music · Kids · Devotional · Sports · Education · Documentary · Business · Others
@@ -28,10 +29,15 @@ projects — the largest community-maintained collection of public IPTV
 streams, plus [Free-TV/IPTV](https://github.com/Free-TV/IPTV).
 `scripts/build_sources.py` rebuilds `scripts/source_channels.json` from
 the latest versions on every run: iptv-org's per-language playlists
-(`hin`, `eng`, `mar`, `pan`, `urd` — all English channels, not just
+(`hin`, `eng`, `mar`, `pan`, `urd`, `bho`, `guj`, `ben`, `tam`, `tel`,
+`mal`, `kan`, `ori`/`ory`, `asm` — all English channels, not just
 Indian), iptv-org's India and Pakistan country feeds, and Free-TV's India,
 UK and USA playlists, de-duplicated by URL. Streams marked geo-blocked
 outside India are skipped since they wouldn't play for Indian viewers.
+YouTube `/live` links are skipped (most IPTV players can't play them).
+Streams that need a specific user-agent or referrer are checked with those
+headers, and the playlist keeps their `#EXTVLCOPT` lines so players send
+them too.
 
 **Haryanvi** was requested but is not included: there is no genuine
 Haryanvi-language broadcast channel in the open-source database (Haryana
