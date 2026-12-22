@@ -846,9 +846,9 @@
   {
     "lang": "Hindi",
     "category": "Others",
-    "extinf": "#EXTINF:-1 tvg-id=\"DiscoveryScience.in@SD\" tvg-logo=\"https://dtil.tmsimg.com/assets/s159107_ld_h15_aa.png?lock=720x540\" group-title=\"Science\",Discovery Science (India) (576p)",
-    "url": "http://edge01.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8",
-    "name": "Discovery Science (India) (576p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"DiscoveryScience.in@SD\" tvg-logo=\"https://dtil.tmsimg.com/assets/s159107_ld_h15_aa.png?lock=720x540\" group-title=\"Science\",Discovery Science (India) (1080p)",
+    "url": "http://edge02.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8",
+    "name": "Discovery Science (India) (1080p)",
     "tvg_id": "DiscoveryScience.in@SD",
     "opts": []
   },
@@ -4845,7 +4845,7 @@
     "lang": "English",
     "category": "Kids",
     "extinf": "#EXTINF:-1 tvg-id=\"4KidsTV.dz@SD\" tvg-logo=\"https://i.imgur.com/507piHp.png\" group-title=\"Kids\",4Kids TV (1080p)",
-    "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8",
     "name": "4Kids TV (1080p)",
     "tvg_id": "4KidsTV.dz@SD",
     "opts": []
@@ -7109,7 +7109,7 @@
     "lang": "English",
     "category": "Others",
     "extinf": "#EXTINF:-1 tvg-id=\"BahrainInternational.bh@SD\" tvg-logo=\"https://i.imgur.com/t6Lmntr.png\" group-title=\"General\",Bahrain International (1080p)",
-    "url": "http://edge01.cdn.omxx.net/live/ar/bh/xx/bahrain_international/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/bh/xx/bahrain_international/index.m3u8",
     "name": "Bahrain International (1080p)",
     "tvg_id": "BahrainInternational.bh@SD",
     "opts": []
@@ -9645,10 +9645,10 @@
   {
     "lang": "English",
     "category": "Movies",
-    "extinf": "#EXTINF:-1 tvg-id=\"CinemaOne.ph@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/thumb/6/6d/Cinema_One_2013_logo.svg/960px-Cinema_One_2013_logo.svg.png\" group-title=\"Movies\",Cinema One (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"CinemaOneGlobal.ph@SD\" tvg-logo=\"https://i.imgur.com/zN8mfDR.png\" group-title=\"Movies\",Cinema One Global (720p)",
     "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/c1/index.m3u8",
-    "name": "Cinema One (720p)",
-    "tvg_id": "CinemaOne.ph@SD",
+    "name": "Cinema One Global (720p)",
+    "tvg_id": "CinemaOneGlobal.ph@SD",
     "opts": []
   },
   {
@@ -10241,9 +10241,9 @@
   {
     "lang": "English",
     "category": "News",
-    "extinf": "#EXTINF:-1 tvg-id=\"CNNInternational.us@MENA\" tvg-logo=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png\" group-title=\"News\",CNN International MENA (576p)",
-    "url": "http://edge01.cdn.omxx.net/live/ar/xx/xx/cnn/index.m3u8",
-    "name": "CNN International MENA (576p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"CNNInternational.us@MENA\" tvg-logo=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png\" group-title=\"News\",CNN International MENA (1080p)",
+    "url": "http://edge02.cdn.omxx.net/live/ar/xx/xx/cnn/index.m3u8",
+    "name": "CNN International MENA (1080p)",
     "tvg_id": "CNNInternational.us@MENA",
     "opts": []
   },
@@ -11417,9 +11417,9 @@
   {
     "lang": "English",
     "category": "Entertainment",
-    "extinf": "#EXTINF:-1 tvg-id=\"DiscoveryFamilyMiddleEast.us@SD\" tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/4/43/Discovery_Family_%E2%80%93_2024_alternate.svg/revision/latest?cb=20241004210057\" group-title=\"Entertainment\",Discovery Family Middle East (720p)",
-    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_discovery_family/index.m3u8",
-    "name": "Discovery Family Middle East (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"DiscoveryFamilyMiddleEast.us@SD\" tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/4/43/Discovery_Family_%E2%80%93_2024_alternate.svg/revision/latest?cb=20241004210057\" group-title=\"Entertainment\",Discovery Family Middle East (1080p)",
+    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_discovery_family/index.m3u8",
+    "name": "Discovery Family Middle East (1080p)",
     "tvg_id": "DiscoveryFamilyMiddleEast.us@SD",
     "opts": []
   },
@@ -11462,9 +11462,9 @@
   {
     "lang": "English",
     "category": "Kids",
-    "extinf": "#EXTINF:-1 tvg-id=\"DisneyChannel.us@East\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/960px-2024_Disney_Channel_text_logo.svg.png\" group-title=\"Kids\",Disney Channel (United States) (1080p)",
-    "url": "http://edge01.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8",
-    "name": "Disney Channel (United States) (1080p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"DisneyChannel.us@East\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/960px-2024_Disney_Channel_text_logo.svg.png\" group-title=\"Kids\",Disney Channel (United States) (720p)",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8",
+    "name": "Disney Channel (United States) (720p)",
     "tvg_id": "DisneyChannel.us@East",
     "opts": []
   },
@@ -11507,8 +11507,17 @@
   {
     "lang": "English",
     "category": "Kids",
+    "extinf": "#EXTINF:-1 tvg-id=\"DisneyJunior.us@East\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/960px-2024_Disney_Jr._Logo.svg.png\" group-title=\"Kids\",Disney Junior (United States) (720p)",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/disney_junior/index.m3u8",
+    "name": "Disney Junior (United States) (720p)",
+    "tvg_id": "DisneyJunior.us@East",
+    "opts": []
+  },
+  {
+    "lang": "English",
+    "category": "Kids",
     "extinf": "#EXTINF:-1 tvg-id=\"DisneyXD.us@East\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png\" group-title=\"Kids\",Disney XD (United States) (720p)",
-    "url": "http://edge01.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8",
     "name": "Disney XD (United States) (720p)",
     "tvg_id": "DisneyXD.us@East",
     "opts": []
@@ -12518,6 +12527,15 @@
   },
   {
     "lang": "English",
+    "category": "Sports",
+    "extinf": "#EXTINF:-1 tvg-id=\"FanDuelTV.us@SD\" tvg-logo=\"https://i.imgur.com/YPHrFU0.png\" group-title=\"Sports\",FanDuel TV (720p)",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/fox_sports_racing/index.m3u8",
+    "name": "FanDuel TV (720p)",
+    "tvg_id": "FanDuelTV.us@SD",
+    "opts": []
+  },
+  {
+    "lang": "English",
     "category": "Others",
     "extinf": "#EXTINF:-1 tvg-id=\"FarajaTelevision.ug@SD\" tvg-logo=\"https://i.imgur.com/NmnOGHI.jpg\" group-title=\"General\",Faraja Television (1080p) [Not 24/7]",
     "url": "https://panel.freedomflixtv.org:3868/hybrid/play.m3u8",
@@ -12970,9 +12988,9 @@
   {
     "lang": "English",
     "category": "Others",
-    "extinf": "#EXTINF:-1 tvg-id=\"FoodNetworkEMEA.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png\" group-title=\"Cooking\",Food Network EMEA (720p)",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8",
-    "name": "Food Network EMEA (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"FoodNetworkEMEA.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png\" group-title=\"Cooking\",Food Network EMEA (1080p)",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8",
+    "name": "Food Network EMEA (1080p)",
     "tvg_id": "FoodNetworkEMEA.us@SD",
     "opts": []
   },
@@ -14495,7 +14513,7 @@
     "lang": "English",
     "category": "Others",
     "extinf": "#EXTINF:-1 tvg-id=\"HGTVArabia.us@SD\" tvg-logo=\"https://i.imgur.com/xJ0f09L.png\" group-title=\"Lifestyle\",HGTV Arabia (1080p)",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_hg_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_hg_hd/index.m3u8",
     "name": "HGTV Arabia (1080p)",
     "tvg_id": "HGTVArabia.us@SD",
     "opts": []
@@ -15216,9 +15234,9 @@
   {
     "lang": "English",
     "category": "Documentary",
-    "extinf": "#EXTINF:-1 tvg-id=\"InvestigationDiscoveryEurope.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png\" group-title=\"Documentary\",Investigation Discovery Europe (720p)",
-    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8",
-    "name": "Investigation Discovery Europe (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"InvestigationDiscoveryEurope.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png\" group-title=\"Documentary\",Investigation Discovery Europe (1080p)",
+    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8",
+    "name": "Investigation Discovery Europe (1080p)",
     "tvg_id": "InvestigationDiscoveryEurope.us@SD",
     "opts": []
   },
@@ -19334,15 +19352,6 @@
     "url": "http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8",
     "name": "Nickelodeon (United Kingdom) (1080p)",
     "tvg_id": "Nickelodeon.uk@SD",
-    "opts": []
-  },
-  {
-    "lang": "English",
-    "category": "Kids",
-    "extinf": "#EXTINF:-1 tvg-id=\"Nickelodeon.us@East\" tvg-logo=\"https://i.imgur.com/E84jnP8.png\" group-title=\"Kids\",Nickelodeon (United States) (1080p)",
-    "url": "http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8",
-    "name": "Nickelodeon (United States) (1080p)",
-    "tvg_id": "Nickelodeon.us@East",
     "opts": []
   },
   {
@@ -25326,7 +25335,7 @@
     "lang": "English",
     "category": "Movies",
     "extinf": "#EXTINF:-1 tvg-id=\"TCM.us@East\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png\" group-title=\"Classic;Movies\",TCM (United States) (720p)",
-    "url": "http://edge01.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8",
     "name": "TCM (United States) (720p)",
     "tvg_id": "TCM.us@East",
     "opts": []
@@ -25334,9 +25343,9 @@
   {
     "lang": "English",
     "category": "Movies",
-    "extinf": "#EXTINF:-1 tvg-id=\"TCMCinema.fr@SD\" tvg-logo=\"https://i.imgur.com/fT4XxM6.png\" group-title=\"Movies\",TCM Cinema (720p)",
-    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8",
-    "name": "TCM Cinema (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"TCMCinema.fr@SD\" tvg-logo=\"https://i.imgur.com/fT4XxM6.png\" group-title=\"Movies\",TCM Cinema (1080p)",
+    "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8",
+    "name": "TCM Cinema (1080p)",
     "tvg_id": "TCMCinema.fr@SD",
     "opts": []
   },
@@ -25344,7 +25353,7 @@
     "lang": "English",
     "category": "Movies",
     "extinf": "#EXTINF:-1 tvg-id=\"TCMMiddleEast.us@SD\" tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest?cb=20191224233600\" group-title=\"Movies\",TCM Middle East (1080p)",
-    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8",
     "name": "TCM Middle East (1080p)",
     "tvg_id": "TCMMiddleEast.us@SD",
     "opts": []
@@ -25813,9 +25822,9 @@
   {
     "lang": "English",
     "category": "Others",
-    "extinf": "#EXTINF:-1 tvg-id=\"TheFilipinoChannelMiddleEast.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png\" group-title=\"Undefined\",The Filipino Channel Middle East (720p)",
-    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8",
-    "name": "The Filipino Channel Middle East (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"TheFilipinoChannelMiddleEast.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png\" group-title=\"Undefined\",The Filipino Channel Middle East (1080p)",
+    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8",
+    "name": "The Filipino Channel Middle East (1080p)",
     "tvg_id": "TheFilipinoChannelMiddleEast.us@SD",
     "opts": []
   },
@@ -26426,7 +26435,7 @@
     "lang": "English",
     "category": "Others",
     "extinf": "#EXTINF:-1 tvg-id=\"TLCArabia.us@SD\" tvg-logo=\"https://i.imgur.com/qcbUHtX.png\" group-title=\"Lifestyle\",TLC Arabia (1080p)",
-    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/tlc/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/tlc/index.m3u8",
     "name": "TLC Arabia (1080p)",
     "tvg_id": "TLCArabia.us@SD",
     "opts": []
@@ -42535,9 +42544,9 @@
   {
     "lang": "Hindi",
     "category": "News",
-    "extinf": "#EXTINF:-1 tvg-id=\"NDTVIndia.in@SD\",NDTV India (720p)",
-    "url": "http://edge01.cdn.omxx.net/live/in/in/unit/ndtv_india/index.m3u8",
-    "name": "NDTV India (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"NDTVIndia.in@SD\",NDTV India (1080p)",
+    "url": "http://edge02.cdn.omxx.net/live/in/in/unit/ndtv_india/index.m3u8",
+    "name": "NDTV India (1080p)",
     "tvg_id": "NDTVIndia.in@SD",
     "opts": []
   },
