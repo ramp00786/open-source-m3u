@@ -845,6 +845,24 @@
   },
   {
     "lang": "Hindi",
+    "category": "Entertainment",
+    "extinf": "#EXTINF:-1 tvg-id=\"DiscoveryChannel.in@SD\" tvg-logo=\"https://dtil.tmsimg.com/assets/GNLZZGG002E9L1W.png?lock=720x540\" group-title=\"Entertainment\",Discovery Channel (India) (576p)",
+    "url": "http://45.251.32.131:8096/DISCOVERY_CHANNEL/index.m3u8",
+    "name": "Discovery Channel (India) (576p)",
+    "tvg_id": "DiscoveryChannel.in@SD",
+    "opts": []
+  },
+  {
+    "lang": "Hindi",
+    "category": "Entertainment",
+    "extinf": "#EXTINF:-1 tvg-id=\"DiscoveryChannel.in@HD\" tvg-logo=\"https://dtil.tmsimg.com/assets/s159106_ld_h15_aa.png?lock=720x540\" group-title=\"Entertainment\",Discovery Channel (India) HD (1080p)",
+    "url": "http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8",
+    "name": "Discovery Channel (India) HD (1080p)",
+    "tvg_id": "DiscoveryChannel.in@HD",
+    "opts": []
+  },
+  {
+    "lang": "Hindi",
     "category": "Others",
     "extinf": "#EXTINF:-1 tvg-id=\"DiscoveryScience.in@SD\" tvg-logo=\"https://dtil.tmsimg.com/assets/s159107_ld_h15_aa.png?lock=720x540\" group-title=\"Science\",Discovery Science (India) (1080p)",
     "url": "http://edge02.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8",
@@ -14450,15 +14468,6 @@
   },
   {
     "lang": "English",
-    "category": "Devotional",
-    "extinf": "#EXTINF:-1 tvg-id=\"HisGraceTV.ke@SD\" tvg-logo=\"https://i.imgur.com/uIlU5im.jpg\" group-title=\"Religious\",His Grace TV (480p) [Not 24/7]",
-    "url": "https://goliveafrica.media:9998/live/6593c35f9c090/index.m3u8",
-    "name": "His Grace TV (480p) [Not 24/7]",
-    "tvg_id": "HisGraceTV.ke@SD",
-    "opts": []
-  },
-  {
-    "lang": "English",
     "category": "Documentary",
     "extinf": "#EXTINF:-1 tvg-id=\"History.us@East\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png\" group-title=\"Documentary\",History (United States) (720p)",
     "url": "http://212.5.144.156:8080/history/index.m3u8",
@@ -18125,15 +18134,6 @@
     "opts": [
       "#EXTVLCOPT:http-referrer=https://muzzone.tv/"
     ]
-  },
-  {
-    "lang": "English",
-    "category": "Devotional",
-    "extinf": "#EXTINF:-1 tvg-id=\"MwangazaTV.ke@SD\" tvg-logo=\"https://i.imgur.com/GjXfuSh.png\" group-title=\"Religious\",Mwangaza TV (720p) [Not 24/7]",
-    "url": "https://goliveafrica.media:9998/live/6516be24a6bac/index.m3u8",
-    "name": "Mwangaza TV (720p) [Not 24/7]",
-    "tvg_id": "MwangazaTV.ke@SD",
-    "opts": []
   },
   {
     "lang": "English",
@@ -23177,15 +23177,6 @@
   {
     "lang": "English",
     "category": "Devotional",
-    "extinf": "#EXTINF:-1 tvg-id=\"SayareTV.ke@SD\" tvg-logo=\"https://i.imgur.com/M2Fnxj7.png\" group-title=\"Religious\",Sayare TV (720p) [Not 24/7]",
-    "url": "https://goliveafrica.media:9998/live/636dedfa327d7/index.m3u8",
-    "name": "Sayare TV (720p) [Not 24/7]",
-    "tvg_id": "SayareTV.ke@SD",
-    "opts": []
-  },
-  {
-    "lang": "English",
-    "category": "Devotional",
     "extinf": "#EXTINF:-1 tvg-id=\"SBNTV.us@SD\" tvg-logo=\"https://i.imgur.com/XLGIz2O.png\" group-title=\"Religious\",SBN TV (720p)",
     "url": "https://watch.sardius.media/channels/Ea867F3e1F56B06/site_c5402f016A/live.m3u8",
     "name": "SBN TV (720p)",
@@ -23467,15 +23458,6 @@
   {
     "lang": "English",
     "category": "Others",
-    "extinf": "#EXTINF:-1 tvg-id=\"SheffieldLiveTV.uk@SD\" tvg-logo=\"https://i.imgur.com/p0QzCFs.png\" group-title=\"Undefined\",Sheffield Live TV (360p) [Not 24/7]",
-    "url": "http://tv.sheffieldlive.org/hls/main.m3u8",
-    "name": "Sheffield Live TV (360p) [Not 24/7]",
-    "tvg_id": "SheffieldLiveTV.uk@SD",
-    "opts": []
-  },
-  {
-    "lang": "English",
-    "category": "Others",
     "extinf": "#EXTINF:-1 tvg-id=\"ShemarooBollywood.us@SD\" tvg-logo=\"https://i.imgur.com/TFxLj80.png\" group-title=\"Undefined\",Shemaroo Bollywood (1080p)",
     "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooenterta-shemabollywood-ono/playlist.m3u8",
     "name": "Shemaroo Bollywood (1080p)",
@@ -23688,42 +23670,6 @@
     "name": "Sky Racing 1 (720p)",
     "tvg_id": "SkyRacing1.au@SD",
     "opts": []
-  },
-  {
-    "lang": "English",
-    "category": "Sports",
-    "extinf": "#EXTINF:-1 tvg-id=\"SkySportsF1.uk@SD\" tvg-logo=\"https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1306.png\" http-referrer=\"https://stmify.com/\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36\" group-title=\"Sports\",Sky Sports F1 (720p)",
-    "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8",
-    "name": "Sky Sports F1 (720p)",
-    "tvg_id": "SkySportsF1.uk@SD",
-    "opts": [
-      "#EXTVLCOPT:http-referrer=https://stmify.com/",
-      "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36"
-    ]
-  },
-  {
-    "lang": "English",
-    "category": "Sports",
-    "extinf": "#EXTINF:-1 tvg-id=\"SkySportsNews.uk@SD\" tvg-logo=\"https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1314.png\" http-referrer=\"https://stmify.com/\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Sports\",Sky Sports News (576p)",
-    "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_PREMIER_LEAGUE/index.m3u8",
-    "name": "Sky Sports News (576p)",
-    "tvg_id": "SkySportsNews.uk@SD",
-    "opts": [
-      "#EXTVLCOPT:http-referrer=https://stmify.com/",
-      "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-    ]
-  },
-  {
-    "lang": "English",
-    "category": "Sports",
-    "extinf": "#EXTINF:-1 tvg-id=\"SkySportsNFL.uk@SD\" tvg-logo=\"https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1333.png\" http-referrer=\"https://stmify.com/\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36\" group-title=\"Sports\",Sky Sports NFL (720p)",
-    "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_ACTION/index.m3u8",
-    "name": "Sky Sports NFL (720p)",
-    "tvg_id": "SkySportsNFL.uk@SD",
-    "opts": [
-      "#EXTVLCOPT:http-referrer=https://stmify.com/",
-      "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36"
-    ]
   },
   {
     "lang": "English",
@@ -24690,15 +24636,6 @@
     "url": "https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8",
     "name": "Stingray Today's Latin Pop (1080p)",
     "tvg_id": "StingrayTodaysLatinPop.ca@SD",
-    "opts": []
-  },
-  {
-    "lang": "English",
-    "category": "Others",
-    "extinf": "#EXTINF:-1 tvg-id=\"StocktonGovTV.us@SD\" tvg-logo=\"https://i.imgur.com/Ko4m4iw.png\" group-title=\"Legislative\",Stockton Gov TV (720p)",
-    "url": "https://cdn3.wowza.com/5/dk84U1p2UUdoMGxT/stockton/G0044_008/playlist.m3u8",
-    "name": "Stockton Gov TV (720p)",
-    "tvg_id": "StocktonGovTV.us@SD",
     "opts": []
   },
   {
@@ -27779,6 +27716,15 @@
     "url": "https://jmp2.uk/plu-66abefe5d2d50d00082c7d12.m3u8",
     "name": "VH1 Queens of Reality",
     "tvg_id": "VH1QueensofReality.us@SD",
+    "opts": []
+  },
+  {
+    "lang": "English",
+    "category": "Music",
+    "extinf": "#EXTINF:-1 tvg-id=\"VH010RobotMusicTelevision.us@HD\" tvg-logo=\"https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp\" group-title=\"Music\",VH010 Robot Music Television (1080p)",
+    "url": "https://hls.botflix.tv/vh010/index.m3u8",
+    "name": "VH010 Robot Music Television (1080p)",
+    "tvg_id": "VH010RobotMusicTelevision.us@HD",
     "opts": []
   },
   {
