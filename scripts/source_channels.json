@@ -37,6 +37,15 @@
   },
   {
     "lang": "Hindi",
+    "category": "Sports",
+    "extinf": "#EXTINF:-1 tvg-id=\"ASports.pk@SD\" tvg-logo=\"https://i.imgur.com/EVJuFRs.png\" group-title=\"Sports\",A Sports (720p)",
+    "url": "https://live.msnetworks.net/a-sports/master.m3u8",
+    "name": "A Sports (720p)",
+    "tvg_id": "ASports.pk@SD",
+    "opts": []
+  },
+  {
+    "lang": "Hindi",
     "category": "Devotional",
     "extinf": "#EXTINF:-1 tvg-id=\"AadinathTV.in@SD\" tvg-logo=\"https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_AADINATH_TV/images/LOGO_HD/image.png\" group-title=\"Religious\",Aadinath TV (576p)",
     "url": "https://cdn.pishow.tv/ott/live/252/master.m3u8",
@@ -224,6 +233,24 @@
     "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8",
     "name": "Andy Haryana (576p)",
     "tvg_id": "AndyHaryana.in@SD",
+    "opts": []
+  },
+  {
+    "lang": "Hindi",
+    "category": "Documentary",
+    "extinf": "#EXTINF:-1 tvg-id=\"AnimalPlanet.in@SD\" tvg-logo=\"https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ANIMAL_PLANET/images/LOGO_HD/image.png\" group-title=\"Documentary\",Animal Planet (India) (576p)",
+    "url": "http://45.251.32.131:8096/ANIMAL_PLANET/index.m3u8",
+    "name": "Animal Planet (India) (576p)",
+    "tvg_id": "AnimalPlanet.in@SD",
+    "opts": []
+  },
+  {
+    "lang": "Hindi",
+    "category": "Documentary",
+    "extinf": "#EXTINF:-1 tvg-id=\"AnimalPlanet.in@HD\" tvg-logo=\"https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ANIMAL_PLANET/images/LOGO_HD/image.png\" group-title=\"Documentary\",Animal Planet (India) HD (1080p)",
+    "url": "http://45.251.32.131:8096/ANIMAL_PLANET_HD/index.m3u8",
+    "name": "Animal Planet (India) HD (1080p)",
+    "tvg_id": "AnimalPlanet.in@HD",
     "opts": []
   },
   {
@@ -863,6 +890,24 @@
   },
   {
     "lang": "Hindi",
+    "category": "Kids",
+    "extinf": "#EXTINF:-1 tvg-id=\"DiscoveryKids.in@SD\" tvg-logo=\"https://i.imgur.com/0iNQvoL.png\" group-title=\"Kids\",Discovery Kids (576p)",
+    "url": "http://45.251.32.131:8096/DISCOVERY_KIDS/index.m3u8",
+    "name": "Discovery Kids (576p)",
+    "tvg_id": "DiscoveryKids.in@SD",
+    "opts": []
+  },
+  {
+    "lang": "Hindi",
+    "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"DiscoveryScience.in@SD\" tvg-logo=\"https://dtil.tmsimg.com/assets/s159107_ld_h15_aa.png?lock=720x540\" group-title=\"Science\",Discovery Science (India) (576p)",
+    "url": "http://45.251.32.131:8096/DISCOVERY_SCIENCE/index.m3u8",
+    "name": "Discovery Science (India) (576p)",
+    "tvg_id": "DiscoveryScience.in@SD",
+    "opts": []
+  },
+  {
+    "lang": "Hindi",
     "category": "Others",
     "extinf": "#EXTINF:-1 tvg-id=\"DishaTV.in@SD\" tvg-logo=\"https://jiotvimages.cdn.jio.com/dare_images/images/Disha_tv.png\" group-title=\"Undefined\",Disha TV (396p)",
     "url": "https://d1msejlow1t3l4.cloudfront.net/fta/dishatv/playlist.m3u8",
@@ -1379,6 +1424,24 @@
     "url": "https://d1msejlow1t3l4.cloudfront.net/fta/insync/playlist.m3u8",
     "name": "Insync (576p)",
     "tvg_id": "Insync.in@SD",
+    "opts": []
+  },
+  {
+    "lang": "Hindi",
+    "category": "Documentary",
+    "extinf": "#EXTINF:-1 tvg-id=\"InvestigationDiscovery.in@SD\" tvg-logo=\"https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INVESTIGATION_DISCOVERY/images/LOGO_HD/image.png\" group-title=\"Documentary\",Investigation Discovery (India) (576p)",
+    "url": "http://45.251.32.131:8096/INVESTIGATION_DISCOVERY/index.m3u8",
+    "name": "Investigation Discovery (India) (576p)",
+    "tvg_id": "InvestigationDiscovery.in@SD",
+    "opts": []
+  },
+  {
+    "lang": "Hindi",
+    "category": "Documentary",
+    "extinf": "#EXTINF:-1 tvg-id=\"InvestigationDiscovery.in@HD\" tvg-logo=\"https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INVESTIGATION_DISCOVERY/images/LOGO_HD/image.png\" group-title=\"Documentary\",Investigation Discovery (India) HD (1080p)",
+    "url": "http://45.251.32.131:8096/INVESTIGATION_DISCOVERY_HD/index.m3u8",
+    "name": "Investigation Discovery (India) HD (1080p)",
+    "tvg_id": "InvestigationDiscovery.in@HD",
     "opts": []
   },
   {
@@ -4133,9 +4196,9 @@
   {
     "lang": "Urdu",
     "category": "News",
-    "extinf": "#EXTINF:-1 tvg-id=\"ARYNews.pk@SD\" tvg-logo=\"https://i.imgur.com/R4KtTbJ.jpg\" group-title=\"News\",ARY News",
-    "url": "https://cdn07lhr.tamashaweb.com:8087/jazzauth/vsat-arynews-abr/live/vsat-arynews-H/chunks_dvr_timeshift-0-3600.m3u8",
-    "name": "ARY News",
+    "extinf": "#EXTINF:-1 tvg-id=\"ARYNews.pk@SD\" tvg-logo=\"https://i.imgur.com/R4KtTbJ.jpg\" group-title=\"News\",ARY News (480p)",
+    "url": "https://live.msnetworks.net/ary-news/master.m3u8",
+    "name": "ARY News (480p)",
     "tvg_id": "ARYNews.pk@SD",
     "opts": []
   },
@@ -4232,9 +4295,9 @@
   {
     "lang": "Urdu",
     "category": "News",
-    "extinf": "#EXTINF:-1 tvg-id=\"DunyaNews.pk@SD\" tvg-logo=\"https://i.imgur.com/1PbtW0y.png\" group-title=\"News\",Dunya News (720p) [Not 24/7]",
-    "url": "https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8",
-    "name": "Dunya News (720p) [Not 24/7]",
+    "extinf": "#EXTINF:-1 tvg-id=\"DunyaNews.pk@SD\" tvg-logo=\"https://i.imgur.com/1PbtW0y.png\" group-title=\"News\",Dunya News (720p)",
+    "url": "https://live.msnetworks.net/dunya-news/master.m3u8",
+    "name": "Dunya News (720p)",
     "tvg_id": "DunyaNews.pk@SD",
     "opts": []
   },
@@ -4272,6 +4335,15 @@
     "url": "https://s3.ideationtec.live/Filmax/Filmax.m3u8",
     "name": "Filmax (576p)",
     "tvg_id": "Filmax.pk@SD",
+    "opts": []
+  },
+  {
+    "lang": "Urdu",
+    "category": "News",
+    "extinf": "#EXTINF:-1 tvg-id=\"GeoNews.pk@SD\" tvg-logo=\"https://i.imgur.com/Op4EsaB.png\" group-title=\"News\",Geo News (720p)",
+    "url": "https://live.msnetworks.net/geo-news/master.m3u8",
+    "name": "Geo News (720p)",
+    "tvg_id": "GeoNews.pk@SD",
     "opts": []
   },
   {
@@ -4322,6 +4394,15 @@
   {
     "lang": "Urdu",
     "category": "Entertainment",
+    "extinf": "#EXTINF:-1 tvg-id=\"HumSitaray.pk@SD\" tvg-logo=\"https://i.imgur.com/D0A0eUJ.png\" group-title=\"Entertainment\",Hum Sitaray (480p)",
+    "url": "https://live.msnetworks.net/hum-sitaray/master.m3u8",
+    "name": "Hum Sitaray (480p)",
+    "tvg_id": "HumSitaray.pk@SD",
+    "opts": []
+  },
+  {
+    "lang": "Urdu",
+    "category": "Entertainment",
     "extinf": "#EXTINF:-1 tvg-id=\"HumTV.pk@HD\" tvg-logo=\"https://i.ibb.co/Tx4GfKT5/Hum-TV-HD.png\" group-title=\"Entertainment\",Hum TV (720p)",
     "url": "https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8",
     "name": "Hum TV (720p)",
@@ -4340,10 +4421,10 @@
   {
     "lang": "Urdu",
     "category": "Devotional",
-    "extinf": "#EXTINF:-1 tvg-id=\"ImamHusseinTV4.iq@SD\" tvg-logo=\"https://i.imgur.com/0UYcylY.png\" group-title=\"Religious\",Imam Hussein TV 4 (1080p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"ImamHusseinTV4Urdu.iq@SD\" tvg-logo=\"https://i.imgur.com/0UYcylY.png\" group-title=\"Religious\",Imam Hussein TV4 Urdu (1080p)",
     "url": "http://ur.imamhossaintv.com/live/ih4.m3u8",
-    "name": "Imam Hussein TV 4 (1080p)",
-    "tvg_id": "ImamHusseinTV4.iq@SD",
+    "name": "Imam Hussein TV4 Urdu (1080p)",
+    "tvg_id": "ImamHusseinTV4Urdu.iq@SD",
     "opts": []
   },
   {
@@ -4362,6 +4443,15 @@
     "url": "https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8",
     "name": "JooMusic (720p)",
     "tvg_id": "JooMusic.pk@SD",
+    "opts": []
+  },
+  {
+    "lang": "Urdu",
+    "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"Kay2HD.pk@SD\" tvg-logo=\"https://i.imgur.com/CRKk0iP.png\" group-title=\"General\",Kay2 HD (720p)",
+    "url": "https://live.msnetworks.net/kay-2/master.m3u8",
+    "name": "Kay2 HD (720p)",
+    "tvg_id": "Kay2HD.pk@SD",
     "opts": []
   },
   {
@@ -4538,10 +4628,37 @@
   {
     "lang": "Urdu",
     "category": "Others",
-    "extinf": "#EXTINF:-1 tvg-id=\"PTVHome.pk@SD\" tvg-logo=\"https://i.imgur.com/O1Bavlz.png\" group-title=\"Undefined\",PTV Home",
-    "url": "http://103.86.132.58:9981/stream/service/2c87c87feb544ce8d317aa60f5cafa62",
-    "name": "PTV Home",
+    "extinf": "#EXTINF:-1 tvg-id=\"PTVGlobal.pk@SD\" tvg-logo=\"https://i.imgur.com/CWFI3wg.png\" group-title=\"General\",PTV Global (720p)",
+    "url": "https://live.msnetworks.net/ptv-global/master.m3u8",
+    "name": "PTV Global (720p)",
+    "tvg_id": "PTVGlobal.pk@SD",
+    "opts": []
+  },
+  {
+    "lang": "Urdu",
+    "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"PTVHome.pk@SD\" tvg-logo=\"https://i.imgur.com/O1Bavlz.png\" group-title=\"Undefined\",PTV Home (720p)",
+    "url": "https://live.msnetworks.net/ptv-home/master.m3u8",
+    "name": "PTV Home (720p)",
     "tvg_id": "PTVHome.pk@SD",
+    "opts": []
+  },
+  {
+    "lang": "Urdu",
+    "category": "News",
+    "extinf": "#EXTINF:-1 tvg-id=\"PTVNews.pk@SD\" tvg-logo=\"https://i.imgur.com/Fpn8VU7.png\" group-title=\"News\",PTV News (720p)",
+    "url": "https://live.msnetworks.net/ptv-news/master.m3u8",
+    "name": "PTV News (720p)",
+    "tvg_id": "PTVNews.pk@SD",
+    "opts": []
+  },
+  {
+    "lang": "Urdu",
+    "category": "Sports",
+    "extinf": "#EXTINF:-1 tvg-id=\"PTVSports.pk@SD\" tvg-logo=\"https://i.imgur.com/CPm6GHA.png\" group-title=\"Sports\",PTV Sports (720p)",
+    "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+    "name": "PTV Sports (720p)",
+    "tvg_id": "PTVSports.pk@SD",
     "opts": []
   },
   {
@@ -6055,6 +6172,15 @@
   {
     "lang": "English",
     "category": "Movies",
+    "extinf": "#EXTINF:-1 tvg-id=\"AMCEurope.uk@UK\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png\" group-title=\"Movies\",AMC Europe (1080p)",
+    "url": "http://85.237.89.70:9590/uk-s/AMC-HD/index.m3u8",
+    "name": "AMC Europe (1080p)",
+    "tvg_id": "AMCEurope.uk@UK",
+    "opts": []
+  },
+  {
+    "lang": "English",
+    "category": "Movies",
     "extinf": "#EXTINF:-1 tvg-id=\"AMCEurope.uk@CzechRepublic\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Movies\",AMC Europe Czech Republic",
     "url": "http://88.212.7.14/live/test_amc_25p/playlist.m3u8",
     "name": "AMC Europe Czech Republic",
@@ -6806,6 +6932,15 @@
     "url": "https://jmp2.uk/plu-61c0925c738ecd000882450a.m3u8",
     "name": "Awkward (Sweden)",
     "tvg_id": "Awkward.se@DK",
+    "opts": []
+  },
+  {
+    "lang": "English",
+    "category": "Movies",
+    "extinf": "#EXTINF:-1 tvg-id=\"AXNAsia.sg@Singapore\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png\" group-title=\"Movies;Series\",AXN Asia (720p)",
+    "url": "https://live.msnetworks.net/axn/master.m3u8",
+    "name": "AXN Asia (720p)",
+    "tvg_id": "AXNAsia.sg@Singapore",
     "opts": []
   },
   {
@@ -8157,7 +8292,7 @@
     "lang": "English",
     "category": "News",
     "extinf": "#EXTINF:-1 tvg-id=\"BTBInfo.pl@SD\" tvg-logo=\"https://btb.j00r.us/img.php?id=87fa06e1418604cb096a0bb3f24e4371&type=Primary&w=400&t=BTB+Info\" group-title=\"Documentary;News\",BTB Info (1080p)",
-    "url": "https://emisja2.btb.j00r.us/iptv/session/4/hls.m3u8",
+    "url": "https://emisja2.btb.j00r.us/iptv/session/4/live.m3u8",
     "name": "BTB Info (1080p)",
     "tvg_id": "BTBInfo.pl@SD",
     "opts": []
@@ -8664,6 +8799,15 @@
   {
     "lang": "English",
     "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"CBCTelevision.ca@CBOTDT\" tvg-logo=\"https://i.imgur.com/v3DJUa8.png\" group-title=\"General\",CBC Television CBOT-DT",
+    "url": "http://204.15.194.229:5004/auto/v5.1",
+    "name": "CBC Television CBOT-DT",
+    "tvg_id": "CBCTelevision.ca@CBOTDT",
+    "opts": []
+  },
+  {
+    "lang": "English",
+    "category": "Others",
     "extinf": "#EXTINF:-1 tvg-id=\"CBCTV8.bb@SD\" tvg-logo=\"https://i.imgur.com/WsD83lq.png\" group-title=\"General\",CBC TV8 (1080p) [Not 24/7]",
     "url": "https://1740288887.rsc.cdn77.org/1740288887/index.m3u8",
     "name": "CBC TV8 (1080p) [Not 24/7]",
@@ -9114,10 +9258,19 @@
   {
     "lang": "English",
     "category": "Others",
-    "extinf": "#EXTINF:-1 tvg-id=\"Channel4.uk@UK\" tvg-logo=\"https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1621.png\" group-title=\"General\",Channel 4 (United Kingdom) (576p)",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8",
-    "name": "Channel 4 (United Kingdom) (576p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"Channel4.uk@UK\" tvg-logo=\"https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1621.png\" group-title=\"General\",Channel 4 (United Kingdom) (1080p)",
+    "url": "http://85.237.89.70:9590/uk-s/Channel-4/index.m3u8",
+    "name": "Channel 4 (United Kingdom) (1080p)",
     "tvg_id": "Channel4.uk@UK",
+    "opts": []
+  },
+  {
+    "lang": "English",
+    "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"Channel5.uk@SD\" tvg-logo=\"https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1800.png\" group-title=\"General\",Channel 5 (United Kingdom) (1080p)",
+    "url": "http://85.237.89.70:9590/uk-s/Channel-5/index.m3u8",
+    "name": "Channel 5 (United Kingdom) (1080p)",
+    "tvg_id": "Channel5.uk@SD",
     "opts": []
   },
   {
@@ -9555,6 +9708,15 @@
   {
     "lang": "English",
     "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"Citytv.ca@HD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Citytv_logo.svg/960px-Citytv_logo.svg.png\" group-title=\"General\",Citytv",
+    "url": "http://204.15.194.229:5004/auto/v57.1",
+    "name": "Citytv",
+    "tvg_id": "Citytv.ca@HD",
+    "opts": []
+  },
+  {
+    "lang": "English",
+    "category": "Others",
     "extinf": "#EXTINF:-1 tvg-id=\"CityTVLakewood.us@SD\" tvg-logo=\"https://i.imgur.com/e1shzv9.png\" group-title=\"General\",CityTV Lakewood (720p)",
     "url": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/lakewood/live/ch1/video.m3u8",
     "name": "CityTV Lakewood (720p)",
@@ -9975,6 +10137,15 @@
     "url": "https://reflect-collier-countyboc.cablecast.tv/live-4/live/stream-1/live.m3u8",
     "name": "Collier TV (720p)",
     "tvg_id": "CollierTV.us@SD",
+    "opts": []
+  },
+  {
+    "lang": "English",
+    "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"ComedyCentral.ro@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png\" group-title=\"Comedy\",Comedy Central (Romania) (576i)",
+    "url": "https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/comedi/usergenrx7zo1kr.m3u8",
+    "name": "Comedy Central (Romania) (576i)",
+    "tvg_id": "ComedyCentral.ro@SD",
     "opts": []
   },
   {
@@ -11084,10 +11255,19 @@
   {
     "lang": "English",
     "category": "Others",
-    "extinf": "#EXTINF:-1 tvg-id=\"DiscoveryScience.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png\" group-title=\"Science\",Discovery Science (1080p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"DiscoveryScience.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png\" group-title=\"Science\",Discovery Science (United States) (1080p)",
     "url": "http://23.237.104.106:8080/USA_SCIENCE/index.m3u8",
-    "name": "Discovery Science (1080p)",
+    "name": "Discovery Science (United States) (1080p)",
     "tvg_id": "DiscoveryScience.us@SD",
+    "opts": []
+  },
+  {
+    "lang": "English",
+    "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"DiscoveryTurbo.in@SD\" tvg-logo=\"https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DISCOVERY_TURBO/images/LOGO_HD/image.png\" group-title=\"Auto\",Discovery Turbo (India) (576p)",
+    "url": "http://45.251.32.131:8096/DISCOVERY_TURBO/index.m3u8",
+    "name": "Discovery Turbo (India) (576p)",
+    "tvg_id": "DiscoveryTurbo.in@SD",
     "opts": []
   },
   {
@@ -11610,6 +11790,15 @@
     "url": "https://jmp2.uk/plu-64d1606b4c5ed80008e3b8b9.m3u8",
     "name": "Dynasty",
     "tvg_id": "Dynasty.us@SD",
+    "opts": []
+  },
+  {
+    "lang": "English",
+    "category": "Entertainment",
+    "extinf": "#EXTINF:-1 tvg-id=\"E4.uk@SD\" tvg-logo=\"https://i.imgur.com/22MfjF4.png\" group-title=\"Entertainment\",E4 (1080p)",
+    "url": "http://85.237.89.70:9590/uk-s/E4/index.m3u8",
+    "name": "E4 (1080p)",
+    "tvg_id": "E4.uk@SD",
     "opts": []
   },
   {
@@ -12464,10 +12653,10 @@
   {
     "lang": "English",
     "category": "Sports",
-    "extinf": "#EXTINF:-1 tvg-id=\"FITE247.us@SD\" tvg-logo=\"https://i.imgur.com/ESV6qgH.png\" group-title=\"Sports\",FITE 24/7 (1080p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"Fite.us@SD\" tvg-logo=\"https://i.imgur.com/4w95NZQ.png\" group-title=\"Sports\",Fite (1080p)",
     "url": "https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8",
-    "name": "FITE 24/7 (1080p)",
-    "tvg_id": "FITE247.us@SD",
+    "name": "Fite (1080p)",
+    "tvg_id": "Fite.us@SD",
     "opts": []
   },
   {
@@ -14568,10 +14757,10 @@
   {
     "lang": "English",
     "category": "Devotional",
-    "extinf": "#EXTINF:-1 tvg-id=\"ImamHusseinTV3.iq@SD\" tvg-logo=\"https://i.imgur.com/emQRHQZ.png\" group-title=\"Religious\",Imam Hussein TV 3 (1080p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"ImamHusseinTV3English.iq@SD\" tvg-logo=\"https://i.imgur.com/emQRHQZ.png\" group-title=\"Religious\",Imam Hussein TV3 English (1080p)",
     "url": "http://en.imamhossaintv.com/live/ih3.m3u8",
-    "name": "Imam Hussein TV 3 (1080p)",
-    "tvg_id": "ImamHusseinTV3.iq@SD",
+    "name": "Imam Hussein TV3 English (1080p)",
+    "tvg_id": "ImamHusseinTV3English.iq@SD",
     "opts": []
   },
   {
@@ -15141,6 +15330,15 @@
     "url": "https://streams2.sofast.tv/ptnr-yupptv/title-JUST_FOR_LAUGHS_GAGS_YUPPTV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2790d143-5874-4146-bf91-9063c52b2f15/manifest.m3u8",
     "name": "Just for Laughs Gags (1080p)",
     "tvg_id": "JustforLaughsGags.us@SD",
+    "opts": []
+  },
+  {
+    "lang": "English",
+    "category": "Devotional",
+    "extinf": "#EXTINF:-1 tvg-id=\"JustGospelTV.za@SD\" tvg-logo=\"https://tv.justgospelrtv.co.za/logo\" group-title=\"Religious\",JustGospel TV (720p)",
+    "url": "https://tv.justgospelrtv.co.za/hls/stream.m3u8",
+    "name": "JustGospel TV (720p)",
+    "tvg_id": "JustGospelTV.za@SD",
     "opts": []
   },
   {
@@ -17371,6 +17569,35 @@
   },
   {
     "lang": "English",
+    "category": "Music",
+    "extinf": "#EXTINF:-1 tvg-id=\"MTV00s.uk@SD\" tvg-logo=\"https://i.imgur.com/l5wBRfF.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36\" group-title=\"Music\",MTV 00s (576i)",
+    "url": "https://autopilot.catcast.tv/mobile.m3u8?channel_id=50275&token=3749c027d288c7660f5017c579dc4178&server=v2.catcast.tv",
+    "name": "MTV 00s (576i)",
+    "tvg_id": "MTV00s.uk@SD",
+    "opts": [
+      "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+    ]
+  },
+  {
+    "lang": "English",
+    "category": "Music",
+    "extinf": "#EXTINF:-1 tvg-id=\"MTV80s.uk@SD\" tvg-logo=\"https://i.imgur.com/N9e5hv5.png\" group-title=\"Music\",MTV 80s (576i)",
+    "url": "https://autopilot.catcast.tv/mobile.m3u8?channel_id=51021&token=23953fd58e1c148355affdc6dd368039&server=v2.catcast.tv",
+    "name": "MTV 80s (576i)",
+    "tvg_id": "MTV80s.uk@SD",
+    "opts": []
+  },
+  {
+    "lang": "English",
+    "category": "Music",
+    "extinf": "#EXTINF:-1 tvg-id=\"MTV90s.uk@SD\" tvg-logo=\"https://i.imgur.com/au5zhwP.png\" group-title=\"Music\",MTV 90s (576i)",
+    "url": "https://autopilot.catcast.tv/mobile.m3u8?channel_id=51022&token=272f0e4e5bdc25d13c300afb4b791b61&server=v2.catcast.tv",
+    "name": "MTV 90s (576i)",
+    "tvg_id": "MTV90s.uk@SD",
+    "opts": []
+  },
+  {
+    "lang": "English",
     "category": "Entertainment",
     "extinf": "#EXTINF:-1 tvg-id=\"MTV.de@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png\" group-title=\"Entertainment\",MTV (Germany)",
     "url": "https://ma.anixa.tv/clips/stream/mtv/playlist.php",
@@ -17877,9 +18104,9 @@
   {
     "lang": "English",
     "category": "Documentary",
-    "extinf": "#EXTINF:-1 tvg-id=\"NationalGeographic.us@East\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png\" group-title=\"Documentary\",National Geographic (United States) (720p)",
-    "url": "http://212.5.144.156:8080/natgeo/index.m3u8",
-    "name": "National Geographic (United States) (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"NationalGeographic.us@East\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png\" group-title=\"Documentary\",National Geographic (United States) (1080p)",
+    "url": "http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8",
+    "name": "National Geographic (United States) (1080p)",
     "tvg_id": "NationalGeographic.us@East",
     "opts": []
   },
@@ -18571,7 +18798,7 @@
     "lang": "English",
     "category": "Sports",
     "extinf": "#EXTINF:-1 tvg-id=\"NHLAntenaPlay.ro@SD\" tvg-logo=\"https://assets.antenaplay.ro/2024/10/25/SN0nevshXwKDcZ2Tw1jm.png\" group-title=\"Sports\",NHL AntenaPlay (576p) [Not 24/7]",
-    "url": "https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8",
+    "url": "https://stream1.antenaplay.ro/promo/nhl-02-0301/chunklist.m3u8",
     "name": "NHL AntenaPlay (576p) [Not 24/7]",
     "tvg_id": "NHLAntenaPlay.ro@SD",
     "opts": []
@@ -18772,7 +18999,7 @@
   {
     "lang": "English",
     "category": "Kids",
-    "extinf": "#EXTINF:-1 tvg-id=\"Nicktoons.us@East\" tvg-logo=\"https://images.pluto.tv/channels/654ca7f92c1d3300086b608c/colorLogoPNG_1751457678592.png\" group-title=\"Kids\",Nicktoons (United States) (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"Nicktoons.us@East\" tvg-logo=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/960px-Nicktoons_Logo_2023.svg.png\" group-title=\"Kids\",Nicktoons (United States) (720p)",
     "url": "http://41.205.93.154/NICKTOONS/index.m3u8",
     "name": "Nicktoons (United States) (720p)",
     "tvg_id": "Nicktoons.us@East",
@@ -18781,7 +19008,7 @@
   {
     "lang": "English",
     "category": "Kids",
-    "extinf": "#EXTINF:-1 tvg-id=\"Nicktoons.us@CA\" tvg-logo=\"https://images.pluto.tv/channels/654ca7f92c1d3300086b608c/colorLogoPNG_1751457678592.png\" group-title=\"Kids\",Nicktoons (United States) CA",
+    "extinf": "#EXTINF:-1 tvg-id=\"Nicktoons.us@CA\" tvg-logo=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/960px-Nicktoons_Logo_2023.svg.png\" group-title=\"Kids\",Nicktoons (United States) CA",
     "url": "https://jmp2.uk/plu-654ca7f92c1d3300086b608c.m3u8",
     "name": "Nicktoons (United States) CA",
     "tvg_id": "Nicktoons.us@CA",
@@ -21367,15 +21594,6 @@
   },
   {
     "lang": "English",
-    "category": "Others",
-    "extinf": "#EXTINF:-1 tvg-id=\"PROTVInternational.ro@SD\" tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/4/4f/PRO_TV_Interna%C8%9Bional_%282017%29.svg/revision/latest/scale-to-width-down/1000?cb=20220821114700\" group-title=\"Undefined\",PRO TV International (576p)",
-    "url": "http://85.14.32.26:8800/udp/239.100.10.209:5000",
-    "name": "PRO TV International (576p)",
-    "tvg_id": "PROTVInternational.ro@SD",
-    "opts": []
-  },
-  {
-    "lang": "English",
     "category": "News",
     "extinf": "#EXTINF:-1 tvg-id=\"PrudentMedia.in@SD\" tvg-logo=\"https://i.imgur.com/DG0x4UD.png\" group-title=\"News\",Prudent Media (1080p)",
     "url": "https://prudentmcdn.rixcast.com/prudentm.m3u8",
@@ -21683,7 +21901,7 @@
   {
     "lang": "English",
     "category": "Others",
-    "extinf": "#EXTINF:-1 tvg-id=\"RaiItalia.it@EuropeAfrica\" tvg-logo=\"https://i.imgur.com/1nN4rEP.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\" group-title=\"Undefined\",Rai Italia (1080p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"RaiItalia.it@EuropeAfrica\" tvg-logo=\"https://i.imgur.com/1nN4rEP.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\" group-title=\"General\",Rai Italia (1080p)",
     "url": "https://d3k8wzt41aflvx.cloudfront.net/RAIEU/Live.m3u8",
     "name": "Rai Italia (1080p)",
     "tvg_id": "RaiItalia.it@EuropeAfrica",
@@ -21851,6 +22069,15 @@
     "url": "https://lds-realwild-samsungau.amagi.tv/playlist.m3u8",
     "name": "Real Wild (1080p)",
     "tvg_id": "RealWild.uk@SD",
+    "opts": []
+  },
+  {
+    "lang": "English",
+    "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"Really.uk@SD\" tvg-logo=\"https://i.imgur.com/lY5sFgo.png\" group-title=\"Undefined\",Really (576p)",
+    "url": "http://94.130.33.171:8089/55/index.m3u8",
+    "name": "Really (576p)",
+    "tvg_id": "Really.uk@SD",
     "opts": []
   },
   {
@@ -22929,6 +23156,15 @@
     "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=71",
     "name": "Skwad Play (1080p)",
     "tvg_id": "SkwadPlay.us@SD",
+    "opts": []
+  },
+  {
+    "lang": "English",
+    "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"SkyMix.uk@SD\" tvg-logo=\"https://i.imgur.com/hHEz5rq.png\" group-title=\"Undefined\",Sky Mix (1080p)",
+    "url": "http://94.130.33.171:8089/43/index.m3u8",
+    "name": "Sky Mix (1080p)",
+    "tvg_id": "SkyMix.uk@SD",
     "opts": []
   },
   {
@@ -24500,9 +24736,9 @@
   {
     "lang": "English",
     "category": "Sports",
-    "extinf": "#EXTINF:-1 tvg-id=\"TenSportsPakistan.pk@SD\" tvg-logo=\"https://i.imgur.com/7qS6TcE.png\" group-title=\"Sports\",Ten Sports Pakistan",
-    "url": "http://121.91.61.106:8000/play/a04h/index.m3u8",
-    "name": "Ten Sports Pakistan",
+    "extinf": "#EXTINF:-1 tvg-id=\"TenSportsPakistan.pk@SD\" tvg-logo=\"https://i.imgur.com/7qS6TcE.png\" group-title=\"Sports\",Ten Sports Pakistan (720p)",
+    "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+    "name": "Ten Sports Pakistan (720p)",
     "tvg_id": "TenSportsPakistan.pk@SD",
     "opts": []
   },
@@ -27658,9 +27894,9 @@
   {
     "lang": "English",
     "category": "Education",
-    "extinf": "#EXTINF:-1 tvg-id=\"WorldChannel.us@KOCETV\" tvg-logo=\"https://worldchannel.org/static/images/logo-world-channel.png\" group-title=\"Education\",World Channel KOCE-TV",
+    "extinf": "#EXTINF:-1 tvg-id=\"WorldChannel.us@KOCETV\" tvg-logo=\"https://worldchannel.org/static/images/logo-world-channel.png\" group-title=\"Education\",World Channel KOCE-TV (720p)",
     "url": "https://world.lls.pbs.org/index_720p.m3u8",
-    "name": "World Channel KOCE-TV",
+    "name": "World Channel KOCE-TV (720p)",
     "tvg_id": "WorldChannel.us@KOCETV",
     "opts": []
   },
@@ -41476,11 +41712,29 @@
   },
   {
     "lang": "Urdu",
+    "category": "News",
+    "extinf": "#EXTINF:-1 tvg-id=\"ARYNews.pk@SD\",ARY News",
+    "url": "https://cdn07lhr.tamashaweb.com:8087/jazzauth/vsat-arynews-abr/live/vsat-arynews-H/chunks_dvr_timeshift-0-3600.m3u8",
+    "name": "ARY News",
+    "tvg_id": "ARYNews.pk@SD",
+    "opts": []
+  },
+  {
+    "lang": "Urdu",
     "category": "Movies",
     "extinf": "#EXTINF:-1 tvg-id=\"BSFilm.pk@SD\",BS Film (576p)",
     "url": "https://live20.bozztv.com/akamaissh101/ssh101/bsfilm/playlist.m3u8",
     "name": "BS Film (576p)",
     "tvg_id": "BSFilm.pk@SD",
+    "opts": []
+  },
+  {
+    "lang": "Urdu",
+    "category": "News",
+    "extinf": "#EXTINF:-1 tvg-id=\"DunyaNews.pk@SD\",Dunya News (INT Feed) (720p) [Not 24/7]",
+    "url": "https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8",
+    "name": "Dunya News (INT Feed) (720p) [Not 24/7]",
+    "tvg_id": "DunyaNews.pk@SD",
     "opts": []
   },
   {
@@ -41571,6 +41825,42 @@
     "url": "https://pixelsmedia.live/livepraisetv/index.m3u8",
     "name": "Praise TV (720p)",
     "tvg_id": "PraiseTV.pk@SD",
+    "opts": []
+  },
+  {
+    "lang": "Urdu",
+    "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"PTVHome.pk@SD\",PTV Home",
+    "url": "http://103.86.132.58:9981/stream/service/2c87c87feb544ce8d317aa60f5cafa62",
+    "name": "PTV Home",
+    "tvg_id": "PTVHome.pk@SD",
+    "opts": []
+  },
+  {
+    "lang": "English",
+    "category": "Sports",
+    "extinf": "#EXTINF:-1 tvg-id=\"TenSportsPakistan.pk@SD\",Ten Sports Pakistan",
+    "url": "http://121.91.61.106:8000/play/a04h/index.m3u8",
+    "name": "Ten Sports Pakistan",
+    "tvg_id": "TenSportsPakistan.pk@SD",
+    "opts": []
+  },
+  {
+    "lang": "Urdu",
+    "category": "Entertainment",
+    "extinf": "#EXTINF:-1 tvg-id=\"ExpressEntertainment.pk@SD\",Express Entertainment (720p)",
+    "url": "https://live.msnetworks.net/express-ent/master.m3u8",
+    "name": "Express Entertainment (720p)",
+    "tvg_id": "ExpressEntertainment.pk@SD",
+    "opts": []
+  },
+  {
+    "lang": "Urdu",
+    "category": "Others",
+    "extinf": "#EXTINF:-1 tvg-id=\"DiscoverPakistan.pk@SD\",Discover Pakistan (720p)",
+    "url": "https://live.msnetworks.net/discover-pk/master.m3u8",
+    "name": "Discover Pakistan (720p)",
+    "tvg_id": "DiscoverPakistan.pk@SD",
     "opts": []
   },
   {
